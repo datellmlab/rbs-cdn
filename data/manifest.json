@@ -852,8 +852,38 @@
       "title": "Aroma Karsa",
       "author": "Dee Lestari",
       "review_url": "https://ruangbukusaya.blog/reviews/aroma-karsa-karya-dee-lestari-ulasan-novel-tentang-jati-wesi-puspa-karsa-dan-obs",
-      "status": "missing_on_periplus",
-      "note": "NOT FOUND di Periplus (search author-filtered 0 hasil)"
+      "book_url": "https://ruangbukusaya.blog/books/aroma-karsa",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Gramedia)",
+      "isbn": "9786022914631",
+      "publisher": "Bentang Pustaka",
+      "price": "Rp179.000",
+      "product_url": "https://www.gramedia.com/products/aroma-karsa-2",
+      "source_image_url": "https://cdn.gramedia.com/uploads/items/aroma-karsa-1_mfyoNpI.jpg",
+      "width": 650,
+      "height": 919,
+      "trimmed_size": [
+        650,
+        919
+      ],
+      "bytes": 201057,
+      "sha256": "b7e4c2c33b01d19e04beef003cd02d2e7cdf27ffd4bb90cccf1b08a0315c3a4a",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/aroma-karsa-cover.webp",
+        "w400_webp": "covers/aroma-karsa-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/aroma-karsa.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/aroma-karsa.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/aroma-karsa.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1pNZYyEPSpl7JEVRtC1AueP5dwyqVQWV5=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1pNZYyEPSpl7JEVRtC1AueP5dwyqVQWV5/view"
+      },
+      "note": "Tidak ada di Periplus; cover Gramedia dipakai atas persetujuan Chacha 2026-12-11",
+      "drive_id": "1pNZYyEPSpl7JEVRtC1AueP5dwyqVQWV5"
     },
     "covers/rindu.jpg": {
       "slug": "rindu",
@@ -861,8 +891,38 @@
       "title": "Rindu",
       "author": "Tere Liye",
       "review_url": "https://ruangbukusaya.blog/reviews/rindu-karya-tere-liye-ulasan-novel-perjalanan-haji-kapal-blitar-holland-1938-ten",
-      "status": "missing_on_periplus",
-      "note": "NOT FOUND di Periplus (0 hasil)"
+      "book_url": "https://ruangbukusaya.blog/books/rindu",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian original Republika (Gramedia)",
+      "isbn": "9786028997904",
+      "publisher": "Republika",
+      "price": "Rp79.000",
+      "product_url": "https://www.gramedia.com/products/rindu-3",
+      "source_image_url": "https://cdn.gramedia.com/uploads/items/9786028997904_rindu_tere_li.jpg",
+      "width": 650,
+      "height": 966,
+      "trimmed_size": [
+        650,
+        966
+      ],
+      "bytes": 44987,
+      "sha256": "4de575ee5b0186519b14924d3f88545d6427bfe4383472f93421a91451457a1a",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/rindu-cover.webp",
+        "w400_webp": "covers/rindu-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/rindu.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/rindu.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/rindu.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1jL6QEXXcHTWPGh8dlz1vL3SOMrkNo6qs=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1jL6QEXXcHTWPGh8dlz1vL3SOMrkNo6qs/view"
+      },
+      "note": "Tidak ada di Periplus; cover Gramedia dipakai atas persetujuan Chacha 2026-12-11",
+      "drive_id": "1jL6QEXXcHTWPGh8dlz1vL3SOMrkNo6qs"
     },
     "covers/dilan-dia-adalah-dilanku-tahun-1990.jpg": {
       "slug": "dilan-dia-adalah-dilanku-tahun-1990",
@@ -870,8 +930,38 @@
       "title": "Dilan: Dia Adalah Dilanku Tahun 1990",
       "author": "Pidi Baiq",
       "review_url": "https://ruangbukusaya.blog/reviews/dilan-dia-adalah-dilanku-tahun-1990-karya-pidi-baiq-cinta-remaja-bandung-yang-bi",
-      "status": "missing_on_periplus",
-      "note": "NOT FOUND di Periplus (0 hasil)"
+      "book_url": "https://ruangbukusaya.blog/books/dilan-dia-adalah-dilanku-tahun-1990",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian New Edisi Revisi (Gramedia)",
+      "isbn": "9786027870864",
+      "publisher": "Pastel Books (Mizan)",
+      "price": "Rp109.000",
+      "product_url": "https://www.gramedia.com/products/dilan-dia-adalah-dilanku-tahun-1990-new-edisi-revisi",
+      "source_image_url": "https://cdn.gramedia.com/uploads/product-metas/4elxd1a-50.jpg",
+      "width": 400,
+      "height": 579,
+      "trimmed_size": [
+        400,
+        579
+      ],
+      "bytes": 31010,
+      "sha256": "58555c3799b9ab3710d97c96033312631d59f7e016cb5567613cd0f3ee07342b",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/dilan-dia-adalah-dilanku-tahun-1990-cover.webp",
+        "w400_webp": "covers/dilan-dia-adalah-dilanku-tahun-1990-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/dilan-dia-adalah-dilanku-tahun-1990.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/dilan-dia-adalah-dilanku-tahun-1990.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/dilan-dia-adalah-dilanku-tahun-1990.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1naICUOrqvyLl4YKiCoesabEpLEZOqwCB=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1naICUOrqvyLl4YKiCoesabEpLEZOqwCB/view"
+      },
+      "note": "Tidak ada di Periplus; cover Gramedia dipakai atas persetujuan Chacha 2026-12-11",
+      "drive_id": "1naICUOrqvyLl4YKiCoesabEpLEZOqwCB"
     },
     "covers/filosofi-teras.jpg": {
       "slug": "filosofi-teras",
@@ -879,8 +969,38 @@
       "title": "Filosofi Teras",
       "author": "Henry Manampiring",
       "review_url": "https://ruangbukusaya.blog/reviews/filosofi-teras-dan-macet-di-gatot-subroto",
-      "status": "missing_on_periplus",
-      "note": "NOT FOUND di Periplus (0 hasil)"
+      "book_url": "https://ruangbukusaya.blog/books/filosofi-teras",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian New Cover paperback (Gramedia)",
+      "isbn": "9786233469319",
+      "publisher": "Penerbit Buku Kompas",
+      "price": "Rp86.400",
+      "product_url": "https://www.gramedia.com/products/filosofi-teras-new-cover",
+      "source_image_url": "https://cdn.gramedia.com/uploads/product-metas/9786233469319_filosofi_teras_cover_baru_sc.jpg",
+      "width": 650,
+      "height": 972,
+      "trimmed_size": [
+        650,
+        972
+      ],
+      "bytes": 208805,
+      "sha256": "302d528d6fe2af30c9377b34f5e45adeffd94dcbcbe408b940b9464dce365066",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/filosofi-teras-cover.webp",
+        "w400_webp": "covers/filosofi-teras-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/filosofi-teras.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/filosofi-teras.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/filosofi-teras.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/169ASR1u7WZuVIaW1YwnWrxiMkI8GYK-D=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/169ASR1u7WZuVIaW1YwnWrxiMkI8GYK-D/view"
+      },
+      "note": "Tidak ada di Periplus; cover Gramedia dipakai atas persetujuan Chacha 2026-12-11",
+      "drive_id": "169ASR1u7WZuVIaW1YwnWrxiMkI8GYK-D"
     },
     "covers/hujan.jpg": {
       "slug": "hujan",
@@ -888,8 +1008,38 @@
       "title": "Hujan",
       "author": "Tere Liye",
       "review_url": "https://ruangbukusaya.blog/reviews/hujan-buku-yang-saya-baca-sambil-nungguin-anak-les",
-      "status": "missing_on_periplus",
-      "note": "NOT FOUND di Periplus (0 hasil)"
+      "book_url": "https://ruangbukusaya.blog/books/hujan",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian reissue Sabak Grip (Gramedia); edisi GPU lama tidak terdaftar",
+      "isbn": "9786239554668",
+      "publisher": "Sabak Grip Nusantara",
+      "price": "Rp109.000",
+      "product_url": "https://www.gramedia.com/products/hujan-2",
+      "source_image_url": "https://cdn.gramedia.com/uploads/items/img20220905_11493451.jpg",
+      "width": 650,
+      "height": 997,
+      "trimmed_size": [
+        650,
+        997
+      ],
+      "bytes": 225636,
+      "sha256": "e399cc1881d20b0f97b1d12dcea719054996254aa4eee70aef28a505bf143eff",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/hujan-cover.webp",
+        "w400_webp": "covers/hujan-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/hujan.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/hujan.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/hujan.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/19hbp_zil4IAfI3TZis8CfpEPoDjW2Eaq=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/19hbp_zil4IAfI3TZis8CfpEPoDjW2Eaq/view"
+      },
+      "note": "Tidak ada di Periplus; cover Gramedia dipakai atas persetujuan Chacha 2026-12-11",
+      "drive_id": "19hbp_zil4IAfI3TZis8CfpEPoDjW2Eaq"
     }
   },
   "storage_status": {
