@@ -1,0 +1,12 @@
+{
+  "name": "RBS CDN",
+  "version": 1,
+  "storages": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public",
+    "vercel": "https://rbs-cdn.vercel.app",
+    "drive_folder": "https://drive.google.com/drive/folders/1EKzWSMI4hAiUYQaQ8sHw4mNiCsx1qJpI",
+    "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn",
+    "telegram": "vault via @milari86_bot (file_id in manifest)"
+  },
+  "files": {}
+}
