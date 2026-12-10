@@ -1040,6 +1040,438 @@
       },
       "note": "Tidak ada di Periplus; cover Gramedia dipakai atas persetujuan Chacha 2026-12-11",
       "drive_id": "19hbp_zil4IAfI3TZis8CfpEPoDjW2Eaq"
+    },
+    "covers/21-pelajaran-untuk-abad-ke-21-hd.jpg": {
+      "slug": "21-pelajaran-untuk-abad-ke-21",
+      "book_slug": "21-pelajaran-untuk-abad-ke-21",
+      "hd": true,
+      "source": "Google Books",
+      "width": 1800,
+      "height": 2700,
+      "bytes": 241273,
+      "sha256": "95e05522d08443996d848992e0c3b6ac0881c4e9ba88d10559b217c54f682544",
+      "variants": {
+        "hd_webp": "covers/21-pelajaran-untuk-abad-ke-21-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/21-pelajaran-untuk-abad-ke-21-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/21-pelajaran-untuk-abad-ke-21-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/21-pelajaran-untuk-abad-ke-21-hd.jpg"
+      }
+    },
+    "covers/atomic-habits-alt-hd.jpg": {
+      "slug": "atomic-habits-alt",
+      "book_slug": "atomic-habits",
+      "hd": true,
+      "source": "Google Books",
+      "width": 1800,
+      "height": 2700,
+      "bytes": 2790883,
+      "sha256": "d95259610d5d0e48ffa0db713f73ed0ce8d03030e15cc15f52cfea37bd7fec7f",
+      "variants": {
+        "hd_webp": "covers/atomic-habits-alt-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/atomic-habits-alt-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/atomic-habits-alt-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/atomic-habits-alt-hd.jpg"
+      }
+    },
+    "covers/cantik-itu-luka-hd.jpg": {
+      "slug": "cantik-itu-luka",
+      "book_slug": "cantik-itu-luka",
+      "hd": true,
+      "source": "Google Books",
+      "width": 1656,
+      "height": 2484,
+      "bytes": 539497,
+      "sha256": "e7b529f1cbd72e3341dbcaca7b45521dec44199b5aca4ee585586a5cfd549a1c",
+      "variants": {
+        "hd_webp": "covers/cantik-itu-luka-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/cantik-itu-luka-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/cantik-itu-luka-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/cantik-itu-luka-hd.jpg"
+      }
+    },
+    "covers/dilan-dia-adalah-dilanku-tahun-1990-hd.jpg": {
+      "slug": "dilan-dia-adalah-dilanku-tahun-1990",
+      "book_slug": "dilan-dia-adalah-dilanku-tahun-1990",
+      "hd": true,
+      "source": "Perpustakaan Kota Cimahi (scan)",
+      "width": 1559,
+      "height": 2374,
+      "bytes": 1165671,
+      "sha256": "406b3b11e3c3ec92d1f98f629981b8ed34b8bcd8ac9a2844ef774c90d187ea92",
+      "variants": {
+        "hd_webp": "covers/dilan-dia-adalah-dilanku-tahun-1990-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/dilan-dia-adalah-dilanku-tahun-1990-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/dilan-dia-adalah-dilanku-tahun-1990-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/dilan-dia-adalah-dilanku-tahun-1990-hd.jpg"
+      }
+    },
+    "covers/filosofi-teras-hd.jpg": {
+      "slug": "filosofi-teras",
+      "book_slug": "filosofi-teras",
+      "hd": true,
+      "source": "Google Books (spread penerbit, dipotong)",
+      "width": 1788,
+      "height": 2555,
+      "bytes": 433367,
+      "sha256": "79092e7d09fc6a6787b6670f137754264f180564b3505b542159b6065496e80a",
+      "variants": {
+        "hd_webp": "covers/filosofi-teras-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/filosofi-teras-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/filosofi-teras-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/filosofi-teras-hd.jpg"
+      }
+    },
+    "covers/lelaki-harimau-hd.jpg": {
+      "slug": "lelaki-harimau",
+      "book_slug": "lelaki-harimau",
+      "hd": true,
+      "source": "Gramedia Pustaka Utama (gpu.id)",
+      "width": 1655,
+      "height": 2478,
+      "bytes": 399590,
+      "sha256": "dabdd9cb4c34f44ba82d020cf0660d5df9a1ad7a33a56b92c95009451e3fc018",
+      "variants": {
+        "hd_webp": "covers/lelaki-harimau-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/lelaki-harimau-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/lelaki-harimau-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/lelaki-harimau-hd.jpg"
+      }
+    },
+    "covers/man-s-search-for-meaning-hd.jpg": {
+      "slug": "man-s-search-for-meaning",
+      "book_slug": "man-s-search-for-meaning",
+      "hd": true,
+      "source": "Google Books",
+      "width": 1744,
+      "height": 2324,
+      "bytes": 277144,
+      "sha256": "ffb455eb786b13f2d6bb567c3927f118a8dea283e2ac2b453610aaba18bdc768",
+      "variants": {
+        "hd_webp": "covers/man-s-search-for-meaning-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/man-s-search-for-meaning-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/man-s-search-for-meaning-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/man-s-search-for-meaning-hd.jpg"
+      }
+    },
+    "covers/psikologi-uang-hd.jpg": {
+      "slug": "psikologi-uang",
+      "book_slug": "psikologi-uang",
+      "hd": true,
+      "source": "Google Books",
+      "width": 1652,
+      "height": 2553,
+      "bytes": 20613,
+      "sha256": "1154d7a64b210898c44ae2784a28fd639cac0888c067782184e487eb0c0c3879",
+      "variants": {
+        "hd_webp": "covers/psikologi-uang-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/psikologi-uang-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/psikologi-uang-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/psikologi-uang-hd.jpg"
+      }
+    },
+    "covers/pulang-hd.jpg": {
+      "slug": "pulang",
+      "book_slug": "pulang",
+      "hd": true,
+      "source": "Google Books",
+      "width": 1576,
+      "height": 2477,
+      "bytes": 307701,
+      "sha256": "4895e224524396cc064c9f70bb4511c51146406dc07228067e017bfa85bc56a3",
+      "variants": {
+        "hd_webp": "covers/pulang-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/pulang-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/pulang-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/pulang-hd.jpg"
+      }
+    },
+    "covers/atomic-habits-hd.jpg": {
+      "slug": "atomic-habits",
+      "book_slug": "atomic-habits",
+      "hd": true,
+      "source": "Fox & Fable Booksellers (foto produk, dipotong)",
+      "width": 1528,
+      "height": 2116,
+      "bytes": 449596,
+      "sha256": "b17f9c397e13151915a91771141c05f8b6bcd0fa7c1002de9a2fcbbcd2e7df64",
+      "variants": {
+        "hd_webp": "covers/atomic-habits-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/atomic-habits-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/atomic-habits-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/atomic-habits-hd.jpg"
+      }
+    },
+    "covers/homo-deus-masa-depan-umat-manusia-hd.jpg": {
+      "slug": "homo-deus-masa-depan-umat-manusia",
+      "book_slug": "homo-deus-masa-depan-umat-manusia",
+      "hd": true,
+      "source": "Museum of the Future store (foto produk, dipotong)",
+      "width": 935,
+      "height": 1103,
+      "bytes": 153403,
+      "sha256": "ee5632347c8821ae6a03f45d389c6a099aaf2c3679a3da9a3afd103511ca1e5e",
+      "variants": {
+        "hd_webp": "covers/homo-deus-masa-depan-umat-manusia-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/homo-deus-masa-depan-umat-manusia-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/homo-deus-masa-depan-umat-manusia-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/homo-deus-masa-depan-umat-manusia-hd.jpg"
+      }
+    },
+    "covers/laskar-pelangi-hd.jpg": {
+      "slug": "laskar-pelangi",
+      "book_slug": "laskar-pelangi",
+      "hd": true,
+      "source": "Gramedia Blog",
+      "width": 650,
+      "height": 1024,
+      "bytes": 171559,
+      "sha256": "955b25909ad2f503c6a4cafa8cfeb510e52b2662b0943ba7bf8e48143a284cd2",
+      "variants": {
+        "hd_webp": "covers/laskar-pelangi-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/laskar-pelangi-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/laskar-pelangi-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/laskar-pelangi-hd.jpg"
+      }
+    },
+    "covers/laskar-pelangi-alt-hd.jpg": {
+      "slug": "laskar-pelangi-alt",
+      "book_slug": "laskar-pelangi",
+      "hd": true,
+      "source": "Macmillan",
+      "width": 660,
+      "height": 1000,
+      "bytes": 133385,
+      "sha256": "f0149b8b4f7a0ff7dc746b3f2055db909a9165ecfd7009a66c8fdbe59467446b",
+      "variants": {
+        "hd_webp": "covers/laskar-pelangi-alt-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/laskar-pelangi-alt-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/laskar-pelangi-alt-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/laskar-pelangi-alt-hd.jpg"
+      }
+    },
+    "covers/bumi-manusia-hd.jpg": {
+      "slug": "bumi-manusia",
+      "book_slug": "bumi-manusia",
+      "hd": true,
+      "source": "Penguin Random House",
+      "width": 452,
+      "height": 700,
+      "bytes": 103821,
+      "sha256": "574c47abdccf9383e15351e866f2fdebd04869bdde2c0faaddbf8c97f398eaba",
+      "variants": {
+        "hd_webp": "covers/bumi-manusia-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/bumi-manusia-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/bumi-manusia-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/bumi-manusia-hd.jpg"
+      }
+    },
+    "covers/anak-semua-bangsa-hd.jpg": {
+      "slug": "anak-semua-bangsa",
+      "book_slug": "anak-semua-bangsa",
+      "hd": true,
+      "source": "Penguin Random House",
+      "width": 437,
+      "height": 700,
+      "bytes": 111702,
+      "sha256": "62a11d607ceaa57a954a27e5baacad3f1e226971795a8c405287a7ed0b8ec1c1",
+      "variants": {
+        "hd_webp": "covers/anak-semua-bangsa-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/anak-semua-bangsa-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/anak-semua-bangsa-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/anak-semua-bangsa-hd.jpg"
+      }
+    },
+    "covers/jejak-langkah-hd.jpg": {
+      "slug": "jejak-langkah",
+      "book_slug": "jejak-langkah",
+      "hd": true,
+      "source": "Penguin Random House",
+      "width": 452,
+      "height": 700,
+      "bytes": 123321,
+      "sha256": "4ef9d8f54befd2539c65ee1c4cf6bc85bf88b1a0dab0a1fdf244e50e4fa5db4e",
+      "variants": {
+        "hd_webp": "covers/jejak-langkah-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/jejak-langkah-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/jejak-langkah-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/jejak-langkah-hd.jpg"
+      }
+    },
+    "covers/rumah-kaca-hd.jpg": {
+      "slug": "rumah-kaca",
+      "book_slug": "rumah-kaca",
+      "hd": true,
+      "source": "Penguin Random House",
+      "width": 451,
+      "height": 700,
+      "bytes": 160702,
+      "sha256": "1e29e2a0dd2dfb0b6d92e347cf31b784ee1e4e183a06b52ad56f99b7b879a68c",
+      "variants": {
+        "hd_webp": "covers/rumah-kaca-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/rumah-kaca-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/rumah-kaca-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/rumah-kaca-hd.jpg"
+      }
+    },
+    "covers/sapiens-riwayat-singkat-umat-manusia-hd.jpg": {
+      "slug": "sapiens-riwayat-singkat-umat-manusia",
+      "book_slug": "sapiens-riwayat-singkat-umat-manusia",
+      "hd": true,
+      "source": "Penguin UK",
+      "width": 326,
+      "height": 500,
+      "bytes": 90913,
+      "sha256": "5faa66c5344362817c03f6e54150034d7a7dd1eae551b0aa4e839e3c2071892c",
+      "variants": {
+        "hd_webp": "covers/sapiens-riwayat-singkat-umat-manusia-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/sapiens-riwayat-singkat-umat-manusia-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/sapiens-riwayat-singkat-umat-manusia-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/sapiens-riwayat-singkat-umat-manusia-hd.jpg"
+      }
+    },
+    "covers/sebuah-seni-untuk-bersikap-bodo-amat-hd.jpg": {
+      "slug": "sebuah-seni-untuk-bersikap-bodo-amat",
+      "book_slug": "sebuah-seni-untuk-bersikap-bodo-amat",
+      "hd": true,
+      "source": "HarperCollins",
+      "width": 432,
+      "height": 648,
+      "bytes": 45861,
+      "sha256": "965cb25c186b23d938559c98649ab8fd7dceac95c7e4b534b9f010a59d6c1d13",
+      "variants": {
+        "hd_webp": "covers/sebuah-seni-untuk-bersikap-bodo-amat-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/sebuah-seni-untuk-bersikap-bodo-amat-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/sebuah-seni-untuk-bersikap-bodo-amat-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/sebuah-seni-untuk-bersikap-bodo-amat-hd.jpg"
+      }
+    },
+    "covers/berani-tidak-disukai-hd.jpg": {
+      "slug": "berani-tidak-disukai",
+      "book_slug": "berani-tidak-disukai",
+      "hd": true,
+      "source": "Simon & Schuster",
+      "width": 1643,
+      "height": 2515,
+      "bytes": 2513939,
+      "sha256": "5ada94736740fe9e9e8899ed9edfb1a62fa40858a3581f9ff7d68d3089194fde",
+      "variants": {
+        "hd_webp": "covers/berani-tidak-disukai-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/berani-tidak-disukai-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/berani-tidak-disukai-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/berani-tidak-disukai-hd.jpg"
+      }
+    },
+    "covers/laut-bercerita-hd.jpg": {
+      "slug": "laut-bercerita",
+      "book_slug": "laut-bercerita",
+      "hd": true,
+      "source": "Penguin Singapore",
+      "width": 403,
+      "height": 650,
+      "bytes": 305939,
+      "sha256": "4ec3339a23e13632d3930ecd9d6169fb3c2b07899b3228754d027221cd8b39e8",
+      "variants": {
+        "hd_webp": "covers/laut-bercerita-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/laut-bercerita-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/laut-bercerita-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/laut-bercerita-hd.jpg"
+      }
+    },
+    "covers/ronggeng-dukuh-paruk-hd.jpg": {
+      "slug": "ronggeng-dukuh-paruk",
+      "book_slug": "ronggeng-dukuh-paruk",
+      "hd": true,
+      "source": "Lontar Foundation",
+      "width": 1636,
+      "height": 2560,
+      "bytes": 306080,
+      "sha256": "a4e195e213f9019d163340c98ee9e4a91f4eeea6492487e73fc8999aa9c2467d",
+      "variants": {
+        "hd_webp": "covers/ronggeng-dukuh-paruk-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/ronggeng-dukuh-paruk-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/ronggeng-dukuh-paruk-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/ronggeng-dukuh-paruk-hd.jpg"
+      }
+    },
+    "covers/lelaki-harimau-alt-hd.jpg": {
+      "slug": "lelaki-harimau-alt",
+      "book_slug": "lelaki-harimau",
+      "hd": true,
+      "source": "Verso Books",
+      "width": 423,
+      "height": 650,
+      "bytes": 78054,
+      "sha256": "1fa38b2adf2f684f0e50d891080a098d723e669b6a15bd55de1dd8bdb9b74e20",
+      "variants": {
+        "hd_webp": "covers/lelaki-harimau-alt-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/lelaki-harimau-alt-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/lelaki-harimau-alt-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/lelaki-harimau-alt-hd.jpg"
+      }
+    },
+    "covers/cantik-itu-luka-alt-hd.jpg": {
+      "slug": "cantik-itu-luka-alt",
+      "book_slug": "cantik-itu-luka",
+      "hd": true,
+      "source": "New Directions",
+      "width": 900,
+      "height": 1350,
+      "bytes": 190720,
+      "sha256": "13657f0389d2776d834c46e524c82d231086cf2cbbcea2b79d81df1e470ca1ff",
+      "variants": {
+        "hd_webp": "covers/cantik-itu-luka-alt-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/cantik-itu-luka-alt-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/cantik-itu-luka-alt-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/cantik-itu-luka-alt-hd.jpg"
+      }
     }
   },
   "storage_status": {
