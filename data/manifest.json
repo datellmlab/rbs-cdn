@@ -1047,7 +1047,7 @@
     "jsdelivr": "live",
     "drive": "live (public anyone-reader, verified 2026-12-11)",
     "vm": "live",
-    "vercel": "pending: connector connected, project creation forbidden (403) - awaiting user creating project rbs-cdn in dashboard",
+    "vercel": "live (git-linked auto-deploy; proxy /cdn/* verified 2026-12-11, X-Cdn-Source jsdelivr; Telegram leg needs TELEGRAM_BOT_TOKEN env)",
     "telegram": "pending channel",
     "cloudflare": "pending connect (Pages backup package ready)"
   }
