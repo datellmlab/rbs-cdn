@@ -1,12 +1,851 @@
 {
   "name": "RBS CDN",
   "version": 1,
+  "updated": "2026-12-11",
   "storages": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public",
     "vercel": "https://rbs-cdn.vercel.app",
     "drive_folder": "https://drive.google.com/drive/folders/1EKzWSMI4hAiUYQaQ8sHw4mNiCsx1qJpI",
     "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn",
-    "telegram": "vault via @milari86_bot (file_id in manifest)"
+    "telegram": "vault via @milari86_bot (file_id per file)"
   },
-  "files": {}
+  "files": {
+    "covers/21-pelajaran-untuk-abad-ke-21.jpg": {
+      "slug": "21-pelajaran-untuk-abad-ke-21",
+      "book_slug": "21-pelajaran-untuk-abad-ke-21",
+      "title": "21 Pelajaran untuk Abad ke-21",
+      "author": "Yuval Noah Harari",
+      "review_url": "https://ruangbukusaya.blog/reviews/21-pelajaran-untuk-abad-ke-21-karya-yuval-noah-harari-ulasan-ai-data-dan-masa-ki",
+      "book_url": "https://ruangbukusaya.blog/books/21-pelajaran-untuk-abad-ke-21",
+      "source": "Periplus",
+      "periplus_title": "21 Lessons for the 21st Century",
+      "edition": "English paperback",
+      "isbn": "9780525512196",
+      "publisher": "Random House",
+      "price": "Rp 536.000",
+      "product_url": "https://www.periplus.com/p/9780525512196/21-lessons-for-the-21st-century",
+      "source_image_url": "https://static.periplus.com/sC7U2ZzPziqaHwVH.L9G8KNBtC0CFVp9f7UQZyPKiM7ASnWMSDWPqvf7UVAabymng--",
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        288,
+        486
+      ],
+      "bytes": 20974,
+      "sha256": "51c3c35c31b46bb1826756d9aba118f46393db4d0ac484c56c2ac255116f72a8",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/21-pelajaran-untuk-abad-ke-21-cover.webp",
+        "w400_webp": "covers/21-pelajaran-untuk-abad-ke-21-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/21-pelajaran-untuk-abad-ke-21.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/21-pelajaran-untuk-abad-ke-21.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/21-pelajaran-untuk-abad-ke-21.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/anak-semua-bangsa.jpg": {
+      "slug": "anak-semua-bangsa",
+      "book_slug": "anak-semua-bangsa",
+      "title": "Anak Semua Bangsa",
+      "author": "Pramoedya Ananta Toer",
+      "review_url": "https://ruangbukusaya.blog/reviews/anak-semua-bangsa-patah-hati-dan-kekosongan",
+      "book_url": "https://ruangbukusaya.blog/books/anak-semua-bangsa",
+      "source": "Periplus",
+      "periplus_title": "Child of All Nations",
+      "edition": "English paperback (Buru Quartet 2)",
+      "isbn": "9780140256338",
+      "publisher": "Penguin",
+      "price": "Rp 343.000",
+      "product_url": "https://www.periplus.com/p/9780140256338/child-of-all-nations",
+      "source_image_url": "https://static.periplus.com/vDtH0QR0_Y6um2dQ3ueHQZjtc6pe9KCRzTXiCGySyecgCCsdlkBqk77TtW2EMUtfA--",
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        323,
+        500
+      ],
+      "bytes": 41084,
+      "sha256": "45619cc7618effcb3e0d68f24994fa3d0825bc0a1632794abef2d961e0c425c7",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/anak-semua-bangsa-cover.webp",
+        "w400_webp": "covers/anak-semua-bangsa-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/anak-semua-bangsa.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/anak-semua-bangsa.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/anak-semua-bangsa.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/atomic-habits-alt.jpg": {
+      "slug": "atomic-habits-alt",
+      "book_slug": "atomic-habits",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "review_url": "https://ruangbukusaya.blog/reviews/atomic-habits-bagus-tapi-nggak-sesakti-kata-orang",
+      "book_url": "https://ruangbukusaya.blog/books/atomic-habits",
+      "source": "Periplus",
+      "periplus_title": "Atomic Habits (US hardcover)",
+      "edition": "English hardcover US",
+      "isbn": "9780735211292",
+      "publisher": null,
+      "price": null,
+      "product_url": "https://www.periplus.com/p/9780735211292/atomic-habits-an-easy-proven-way-to-build-good-habits-break-bad-ones",
+      "source_image_url": null,
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        340,
+        500
+      ],
+      "bytes": 32965,
+      "sha256": "a6f79d8ba3eb01c424305ed52c4702f2e1b6c5a0a7b45bd22d50b3c8b74ebb80",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/atomic-habits-alt-cover.webp",
+        "w400_webp": "covers/atomic-habits-alt-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/atomic-habits-alt.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/atomic-habits-alt.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/atomic-habits-alt.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/atomic-habits.jpg": {
+      "slug": "atomic-habits",
+      "book_slug": "atomic-habits",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "review_url": "https://ruangbukusaya.blog/reviews/atomic-habits-bagus-tapi-nggak-sesakti-kata-orang",
+      "book_url": "https://ruangbukusaya.blog/books/atomic-habits",
+      "source": "Periplus",
+      "periplus_title": "Atomic Habits",
+      "edition": "English paperback UK (primary)",
+      "isbn": "9781847941831",
+      "publisher": "Cornerstone",
+      "price": "Rp 458.000",
+      "product_url": "https://www.periplus.com/p/9781847941831/atomic-habits",
+      "source_image_url": "https://static.periplus.com/lay3uOI8R7pu06l3GdCAEPMGOXUP9rr2yZavJprmmhajmsR006CSe4H3YimFkpwQg--",
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        335,
+        484
+      ],
+      "bytes": 33213,
+      "sha256": "5cade31662e864122fbc804642c5fcad5e3f342f4049d5c1609428c48530005c",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/atomic-habits-cover.webp",
+        "w400_webp": "covers/atomic-habits-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/atomic-habits.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/atomic-habits.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/atomic-habits.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/berani-tidak-disukai.jpg": {
+      "slug": "berani-tidak-disukai",
+      "book_slug": "berani-tidak-disukai",
+      "title": "Berani Tidak Disukai",
+      "author": "Ichiro Kishimi & Fumitake Koga",
+      "review_url": "https://ruangbukusaya.blog/reviews/berani-tidak-disukai-karya-ichiro-kishimi-fumitake-koga-ulasan-psikologi-adler-u",
+      "book_url": "https://ruangbukusaya.blog/books/berani-tidak-disukai",
+      "source": "Periplus",
+      "periplus_title": "The Courage to Be Disliked",
+      "edition": "English paperback",
+      "isbn": "9781668213933",
+      "publisher": "Pocket Books",
+      "price": "Rp 220.000",
+      "product_url": "https://www.periplus.com/p/9781668213933/the-courage-to-be-disliked",
+      "source_image_url": "https://static.periplus.com/hSWeQADXTgCVOpzUTbglQwzCCAu4aS.yUwmfzrmMaE_TL1u9.OgCxCIdx12FHZMGQ--",
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        315,
+        500
+      ],
+      "bytes": 31928,
+      "sha256": "95908abaaa1df130160e9583a19ec9acc233fb3e9e5751d26a94249ce217e9a0",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/berani-tidak-disukai-cover.webp",
+        "w400_webp": "covers/berani-tidak-disukai-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/berani-tidak-disukai.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/berani-tidak-disukai.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/berani-tidak-disukai.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/bumi-manusia.jpg": {
+      "slug": "bumi-manusia",
+      "book_slug": "bumi-manusia",
+      "title": "Bumi Manusia",
+      "author": "Pramoedya Ananta Toer",
+      "review_url": "https://ruangbukusaya.blog/reviews/bumi-manusia-gema-suara-pribumi-di-persimpangan-era-kolonial",
+      "book_url": "https://ruangbukusaya.blog/books/bumi-manusia",
+      "source": "Periplus",
+      "periplus_title": "This Earth of Mankind",
+      "edition": "English paperback (Buru Quartet 1)",
+      "isbn": "9780140256352",
+      "publisher": "Penguin",
+      "price": "Rp 429.000",
+      "product_url": "https://www.periplus.com/p/9780140256352/this-earth-of-mankind",
+      "source_image_url": "https://static.periplus.com/oDxoRiy.7u_LFfoJFe.l70wcFYkoKbds.6yD_AFCsz6l8nGQ7PRTG6F7nwBzRSLhw--",
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        331,
+        500
+      ],
+      "bytes": 35446,
+      "sha256": "8d109660a266ee34447f9a0a11e818d00aaaa294190dc10480597e342518d20c",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/bumi-manusia-cover.webp",
+        "w400_webp": "covers/bumi-manusia-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/bumi-manusia.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/bumi-manusia.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/bumi-manusia.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/cantik-itu-luka-alt.jpg": {
+      "slug": "cantik-itu-luka-alt",
+      "book_slug": "cantik-itu-luka",
+      "title": "Cantik Itu Luka",
+      "author": "Eka Kurniawan",
+      "review_url": "https://ruangbukusaya.blog/reviews/cantik-itu-luka-absurd-brutal-dan-susah-dilupain",
+      "book_url": "https://ruangbukusaya.blog/books/cantik-itu-luka",
+      "source": "Periplus",
+      "periplus_title": "Beauty Is a Wound",
+      "edition": "English",
+      "isbn": "9780811223638",
+      "publisher": null,
+      "price": null,
+      "product_url": "https://www.periplus.com/p/9780811223638/beauty-is-a-wound",
+      "source_image_url": null,
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        340,
+        500
+      ],
+      "bytes": 34569,
+      "sha256": "5fbadf6126408d502675b39c1f26de52b545b2c6061cf330f80c1174e49b0bd1",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/cantik-itu-luka-alt-cover.webp",
+        "w400_webp": "covers/cantik-itu-luka-alt-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/cantik-itu-luka-alt.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/cantik-itu-luka-alt.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/cantik-itu-luka-alt.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/cantik-itu-luka.jpg": {
+      "slug": "cantik-itu-luka",
+      "book_slug": "cantik-itu-luka",
+      "title": "Cantik Itu Luka",
+      "author": "Eka Kurniawan",
+      "review_url": "https://ruangbukusaya.blog/reviews/cantik-itu-luka-absurd-brutal-dan-susah-dilupain",
+      "book_url": "https://ruangbukusaya.blog/books/cantik-itu-luka",
+      "source": "Periplus",
+      "periplus_title": "Cantik Itu Luka",
+      "edition": "Indonesian (primary)",
+      "isbn": "9786020312583",
+      "publisher": "Gramedia Pustaka Utama",
+      "price": "Rp 100.000",
+      "product_url": "https://www.periplus.com/p/9786020312583/cantik-itu-luka",
+      "source_image_url": "https://static.periplus.com/uQZHaY59iIMqqp5E3lOKJLZh7Ik7mKEOUVsA52Z0l8Yf5_9gmNDY645K8JcxXTlXA--",
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        364,
+        500
+      ],
+      "bytes": 44804,
+      "sha256": "ceb04cc86236331ae3dc796c326d4ad52e32100863e771b1ad818efe84e62c8b",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/cantik-itu-luka-cover.webp",
+        "w400_webp": "covers/cantik-itu-luka-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/cantik-itu-luka.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/cantik-itu-luka.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/cantik-itu-luka.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/homo-deus-masa-depan-umat-manusia.jpg": {
+      "slug": "homo-deus-masa-depan-umat-manusia",
+      "book_slug": "homo-deus-masa-depan-umat-manusia",
+      "title": "Homo Deus: Masa Depan Umat Manusia",
+      "author": "Yuval Noah Harari",
+      "review_url": "https://ruangbukusaya.blog/reviews/homo-deus-karya-yuval-noah-harari-ulasan-masa-depan-umat-manusia-keabadian-dan-d",
+      "book_url": "https://ruangbukusaya.blog/books/homo-deus-masa-depan-umat-manusia",
+      "source": "Periplus",
+      "periplus_title": "Homo Deus",
+      "edition": "English paperback",
+      "isbn": "9781784703936",
+      "publisher": "Vintage",
+      "price": "Rp 341.000",
+      "product_url": "https://www.periplus.com/p/9781784703936/homo-deus",
+      "source_image_url": "https://static.periplus.com/hSWeQADXTgCVOpzUTbglQxQH6tQXKauhTwALxGq66w8wzxSMmo8o8Mvb8Kkc6b1SA--",
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        330,
+        500
+      ],
+      "bytes": 26502,
+      "sha256": "121c887fa3cdaa836eefbb378e405be773e63b166d9d0b627ed1705055540611",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/homo-deus-masa-depan-umat-manusia-cover.webp",
+        "w400_webp": "covers/homo-deus-masa-depan-umat-manusia-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/homo-deus-masa-depan-umat-manusia.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/homo-deus-masa-depan-umat-manusia.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/homo-deus-masa-depan-umat-manusia.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/jejak-langkah.jpg": {
+      "slug": "jejak-langkah",
+      "book_slug": "jejak-langkah",
+      "title": "Jejak Langkah",
+      "author": "Pramoedya Ananta Toer",
+      "review_url": "https://ruangbukusaya.blog/reviews/jejak-langkah-karya-pramoedya-ananta-toer-minke-mengorganisasi-perlawanan-tanpa-",
+      "book_url": "https://ruangbukusaya.blog/books/jejak-langkah",
+      "source": "Periplus",
+      "periplus_title": "Footsteps",
+      "edition": "English paperback (Buru Quartet 3)",
+      "isbn": "9780140256345",
+      "publisher": "Penguin",
+      "price": "Rp 383.000",
+      "product_url": "https://www.periplus.com/p/9780140256345/footsteps",
+      "source_image_url": "https://static.periplus.com/s34xv7ksqDarVytrsx3pF2d1AtvakFzmGhWlWse708W1ge.a3LiRWbWOR_TcMUSnQ--",
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        333,
+        500
+      ],
+      "bytes": 38094,
+      "sha256": "d69a38f916c3c388c738f71da0efa3a16f0f15c5925ea7cf1c53167c35fd5426",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/jejak-langkah-cover.webp",
+        "w400_webp": "covers/jejak-langkah-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/jejak-langkah.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/jejak-langkah.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/jejak-langkah.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/laskar-pelangi-alt.jpg": {
+      "slug": "laskar-pelangi-alt",
+      "book_slug": "laskar-pelangi",
+      "title": "Laskar Pelangi",
+      "author": "Andrea Hirata",
+      "review_url": "https://ruangbukusaya.blog/reviews/laskar-pelangi-karya-andrea-hirata-ulasan-novel-tentang-persahabatan-pendidikan-",
+      "book_url": "https://ruangbukusaya.blog/books/laskar-pelangi",
+      "source": "Periplus",
+      "periplus_title": "The Rainbow Troops",
+      "edition": "English",
+      "isbn": "9780374534448",
+      "publisher": null,
+      "price": null,
+      "product_url": "https://www.periplus.com/p/9780374534448/the-rainbow-troops",
+      "source_image_url": null,
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        335,
+        500
+      ],
+      "bytes": 28030,
+      "sha256": "b3e3f767cca4fc023277fe75ccdc190f1927a6276047b74e5b683b15ab08c629",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/laskar-pelangi-alt-cover.webp",
+        "w400_webp": "covers/laskar-pelangi-alt-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/laskar-pelangi-alt.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/laskar-pelangi-alt.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/laskar-pelangi-alt.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/laskar-pelangi.jpg": {
+      "slug": "laskar-pelangi",
+      "book_slug": "laskar-pelangi",
+      "title": "Laskar Pelangi",
+      "author": "Andrea Hirata",
+      "review_url": "https://ruangbukusaya.blog/reviews/laskar-pelangi-karya-andrea-hirata-ulasan-novel-tentang-persahabatan-pendidikan-",
+      "book_url": "https://ruangbukusaya.blog/books/laskar-pelangi",
+      "source": "Periplus",
+      "periplus_title": "Laskar Pelangi",
+      "edition": "Indonesian (primary)",
+      "isbn": "9786028811361",
+      "publisher": "Bentang Pustaka",
+      "price": "Rp 69.000",
+      "product_url": "https://www.periplus.com/p/9786028811361/laskar-pelangi",
+      "source_image_url": "https://static.periplus.com/hKniSPjXJuUafQnnNKIioCR6GmxDi6TPyFmVb3zzcM8XtdlbD0C6vfXCn.BR3wiUw--",
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        326,
+        500
+      ],
+      "bytes": 25116,
+      "sha256": "940b12c4bcc53ece399b8c0a94ebac66974d1e67e1615d8ad87a53655758889d",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/laskar-pelangi-cover.webp",
+        "w400_webp": "covers/laskar-pelangi-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/laskar-pelangi.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/laskar-pelangi.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/laskar-pelangi.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/laut-bercerita.jpg": {
+      "slug": "laut-bercerita",
+      "book_slug": "laut-bercerita",
+      "title": "Laut Bercerita",
+      "author": "Leila S. Chudori",
+      "review_url": "https://ruangbukusaya.blog/reviews/butuh-seminggu-buat-pulih-setelah-baca-laut-bercerita",
+      "book_url": "https://ruangbukusaya.blog/books/laut-bercerita",
+      "source": "Periplus",
+      "periplus_title": "The Sea Speaks His Name",
+      "edition": "English translation",
+      "isbn": "9789814882316",
+      "publisher": "PRH SEA",
+      "price": "Rp 320.000",
+      "product_url": "https://www.periplus.com/p/9789814882316/the-sea-speaks-his-name",
+      "source_image_url": "https://static.periplus.com/otLb55yzMqDFKotD3vKLuliLVVo.iC7CyB72Ehxib.jPxtTos_7LuF.Y3_iJ7SvIA--",
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        324,
+        500
+      ],
+      "bytes": 39454,
+      "sha256": "799201bbd74cab2e7925b3de9b1e0f28f6bcc7ed4eb55198cd84d8013e322817",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/laut-bercerita-cover.webp",
+        "w400_webp": "covers/laut-bercerita-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/laut-bercerita.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/laut-bercerita.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/laut-bercerita.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/lelaki-harimau-alt.jpg": {
+      "slug": "lelaki-harimau-alt",
+      "book_slug": "lelaki-harimau",
+      "title": "Lelaki Harimau",
+      "author": "Eka Kurniawan",
+      "review_url": "https://ruangbukusaya.blog/reviews/lelaki-harimau-karya-eka-kurniawan-ulasan-novel-tentang-margio-harimau-putih-dan",
+      "book_url": "https://ruangbukusaya.blog/books/lelaki-harimau",
+      "source": "Periplus",
+      "periplus_title": "Man Tiger",
+      "edition": "English (Verso)",
+      "isbn": "9781781688595",
+      "publisher": null,
+      "price": null,
+      "product_url": "https://www.periplus.com/p/9781781688595/man-tiger",
+      "source_image_url": null,
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        337,
+        500
+      ],
+      "bytes": 23237,
+      "sha256": "ddf3aab5ec3a497233ee9893e69c092654fb9e13babd06f3f818e58770948ad5",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/lelaki-harimau-alt-cover.webp",
+        "w400_webp": "covers/lelaki-harimau-alt-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/lelaki-harimau-alt.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/lelaki-harimau-alt.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/lelaki-harimau-alt.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/lelaki-harimau.jpg": {
+      "slug": "lelaki-harimau",
+      "book_slug": "lelaki-harimau",
+      "title": "Lelaki Harimau",
+      "author": "Eka Kurniawan",
+      "review_url": "https://ruangbukusaya.blog/reviews/lelaki-harimau-karya-eka-kurniawan-ulasan-novel-tentang-margio-harimau-putih-dan",
+      "book_url": "https://ruangbukusaya.blog/books/lelaki-harimau",
+      "source": "Periplus",
+      "periplus_title": "Lelaki Harimau",
+      "edition": "Indonesian (primary)",
+      "isbn": "9786020307497",
+      "publisher": "Gramedia Pustaka Utama",
+      "price": "Rp 45.000",
+      "product_url": "https://www.periplus.com/p/9786020307497/lelaki-harimau",
+      "source_image_url": "https://static.periplus.com/iesMIIdEkVsJQHo_4eLN4fwh1m8MjKhmAOFS_rbsGZQCm83Pk7Qj8aRlKN2j7ET1w--",
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        356,
+        500
+      ],
+      "bytes": 30559,
+      "sha256": "7da96746d207e96b38e356a0a5fd37f8c16c9c0fd184364e5421e6039c8f4ce7",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/lelaki-harimau-cover.webp",
+        "w400_webp": "covers/lelaki-harimau-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/lelaki-harimau.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/lelaki-harimau.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/lelaki-harimau.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/man-s-search-for-meaning.jpg": {
+      "slug": "man-s-search-for-meaning",
+      "book_slug": "man-s-search-for-meaning",
+      "title": "Man's Search for Meaning",
+      "author": "Viktor E. Frankl",
+      "review_url": "https://ruangbukusaya.blog/reviews/man-s-search-for-meaning-karya-viktor-e-frankl-ulasan-logoterapi-makna-hidup-dan",
+      "book_url": "https://ruangbukusaya.blog/books/man-s-search-for-meaning",
+      "source": "Periplus",
+      "periplus_title": "Man's Search for Meaning",
+      "edition": "English paperback",
+      "isbn": "9780807014271",
+      "publisher": "Beacon Press",
+      "price": "Rp 360.000",
+      "product_url": "https://www.periplus.com/p/9780807014271/man-s-search-for-meaning",
+      "source_image_url": "https://static.periplus.com/lgpKIKHVXuvcehBqdBKCrqqvHLNhhGOgprwS_0Z1HXQOuqy_DwiwNyQ6UhrrEeDXg--",
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        332,
+        500
+      ],
+      "bytes": 46610,
+      "sha256": "bead40e1f7e779992c04765f29330a11afa06c8de71bd8f02556737cfb473898",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/man-s-search-for-meaning-cover.webp",
+        "w400_webp": "covers/man-s-search-for-meaning-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/man-s-search-for-meaning.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/man-s-search-for-meaning.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/man-s-search-for-meaning.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/psikologi-uang.jpg": {
+      "slug": "psikologi-uang",
+      "book_slug": "psikologi-uang",
+      "title": "Psikologi Uang",
+      "author": "Morgan Housel",
+      "review_url": "https://ruangbukusaya.blog/reviews/psikologi-uang-karya-morgan-housel-pelajaran-praktis-tentang-uang-perilaku-dan-k",
+      "book_url": "https://ruangbukusaya.blog/books/psikologi-uang",
+      "source": "Periplus",
+      "periplus_title": "The Psychology of Money",
+      "edition": "English paperback",
+      "isbn": "9780857197689",
+      "publisher": "Harriman House",
+      "price": "Rp 345.000",
+      "product_url": "https://www.periplus.com/p/9780857197689/the-psychology-of-money",
+      "source_image_url": "https://static.periplus.com/ihrAwdYfsefbvbbDdw.0WDt5jx_Ekn6KZdSFBT9Q7ZvCfYhGGQvQzb4atOg91vplA--",
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        327,
+        500
+      ],
+      "bytes": 31385,
+      "sha256": "11ea5573021182626448de910d4d3477ce5a14fa6fbac219b869674b34db6d64",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/psikologi-uang-cover.webp",
+        "w400_webp": "covers/psikologi-uang-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/psikologi-uang.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/psikologi-uang.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/psikologi-uang.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/pulang.jpg": {
+      "slug": "pulang",
+      "book_slug": "pulang",
+      "title": "Pulang",
+      "author": "Leila S. Chudori",
+      "review_url": "https://ruangbukusaya.blog/reviews/pulang-leila-s-chudori-novel-tentang-eksil-1965-paris-dan-arti-rumah",
+      "book_url": "https://ruangbukusaya.blog/books/pulang",
+      "source": "Periplus",
+      "periplus_title": "Home",
+      "edition": "English translation",
+      "isbn": "9781941920107",
+      "publisher": "Deep Vellum",
+      "price": "Rp 364.000",
+      "product_url": "https://www.periplus.com/p/9781941920107/home",
+      "source_image_url": "https://static.periplus.com/jpQj2NnoBWBVbrSuVxsClpE.FSqXNlifV5yr13IQqu7oK2w8bzm5m7zGLU4iPQ32Q--",
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        324,
+        500
+      ],
+      "bytes": 22856,
+      "sha256": "b35f41ec1ff2857c51aaa454c2f2d916483195373584deb9d1789fd652a6fe54",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/pulang-cover.webp",
+        "w400_webp": "covers/pulang-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/pulang.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/pulang.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/pulang.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/ronggeng-dukuh-paruk.jpg": {
+      "slug": "ronggeng-dukuh-paruk",
+      "book_slug": "ronggeng-dukuh-paruk",
+      "title": "Ronggeng Dukuh Paruk",
+      "author": "Ahmad Tohari",
+      "review_url": "https://ruangbukusaya.blog/reviews/ronggeng-dukuh-paruk-karya-ahmad-tohari-ulasan-novel-tentang-srintil-kemiskinan-",
+      "book_url": "https://ruangbukusaya.blog/books/ronggeng-dukuh-paruk",
+      "source": "Periplus",
+      "periplus_title": "The Dancer: Novel",
+      "edition": "English translation (Lontar)",
+      "isbn": "9786029144215",
+      "publisher": "Lontar Foundation",
+      "price": "Rp 250.000",
+      "product_url": "https://www.periplus.com/p/9786029144215/the-dancer-novel",
+      "source_image_url": "https://static.periplus.com/qzA1VMeDxjm_L9mrf9q_o6SDZj9FPfcVgM1rOWwtCdMQrW6uOCseDXSNuI00Imrvw--",
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        328,
+        500
+      ],
+      "bytes": 21316,
+      "sha256": "cb7ba9d629f1e745ee0c0da1dca65b92f3cabc12b19cebe3339ae08324614c98",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/ronggeng-dukuh-paruk-cover.webp",
+        "w400_webp": "covers/ronggeng-dukuh-paruk-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/ronggeng-dukuh-paruk.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/ronggeng-dukuh-paruk.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/ronggeng-dukuh-paruk.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/rumah-kaca.jpg": {
+      "slug": "rumah-kaca",
+      "book_slug": "rumah-kaca",
+      "title": "Rumah Kaca",
+      "author": "Pramoedya Ananta Toer",
+      "review_url": "https://ruangbukusaya.blog/reviews/rumah-kaca-karya-pramoedya-ananta-toer-ulasan-penutup-tetralogi-buru-tentang-pen",
+      "book_url": "https://ruangbukusaya.blog/books/rumah-kaca",
+      "source": "Periplus",
+      "periplus_title": "House of Glass",
+      "edition": "English paperback (Buru Quartet 4)",
+      "isbn": "9780140256796",
+      "publisher": "Penguin",
+      "price": "Rp 383.000",
+      "product_url": "https://www.periplus.com/p/9780140256796/house-of-glass",
+      "source_image_url": "https://static.periplus.com/rRe_XvuZGMRE5cEPn1ZxaNeajwr48Yk8EuyakR9DdXnvgLx7JGrCa.KkGnQEHx6TA--",
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        333,
+        500
+      ],
+      "bytes": 42029,
+      "sha256": "64b5542a80298a101837ed94301b70c07753ee576a4532bce46fbc131fbdb56e",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/rumah-kaca-cover.webp",
+        "w400_webp": "covers/rumah-kaca-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/rumah-kaca.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/rumah-kaca.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/rumah-kaca.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/sapiens-riwayat-singkat-umat-manusia.jpg": {
+      "slug": "sapiens-riwayat-singkat-umat-manusia",
+      "book_slug": "sapiens-riwayat-singkat-umat-manusia",
+      "title": "Sapiens: Riwayat Singkat Umat Manusia",
+      "author": "Yuval Noah Harari",
+      "review_url": "https://ruangbukusaya.blog/reviews/sapiens-riwayat-singkat-umat-manusia-karya-yuval-noah-harari-mengapa-homo-sapien",
+      "book_url": "https://ruangbukusaya.blog/books/sapiens-riwayat-singkat-umat-manusia",
+      "source": "Periplus",
+      "periplus_title": "Sapiens",
+      "edition": "English paperback",
+      "isbn": "9780099590088",
+      "publisher": "Vintage",
+      "price": "Rp 325.000",
+      "product_url": "https://www.periplus.com/p/9780099590088/sapiens",
+      "source_image_url": "https://static.periplus.com/qO2o.1QDnsMbR59PbnSDL1H9vkQgsKnOklk1Hh432IwTru1_k4HsZ3AnNpq0tYRXA--",
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        316,
+        469
+      ],
+      "bytes": 23178,
+      "sha256": "35cc06b1169732b04a9fb9e392b78814fe7ae931831d333dc7734e56716a629a",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/sapiens-riwayat-singkat-umat-manusia-cover.webp",
+        "w400_webp": "covers/sapiens-riwayat-singkat-umat-manusia-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/sapiens-riwayat-singkat-umat-manusia.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/sapiens-riwayat-singkat-umat-manusia.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/sapiens-riwayat-singkat-umat-manusia.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/sebuah-seni-untuk-bersikap-bodo-amat.jpg": {
+      "slug": "sebuah-seni-untuk-bersikap-bodo-amat",
+      "book_slug": "sebuah-seni-untuk-bersikap-bodo-amat",
+      "title": "Sebuah Seni untuk Bersikap Bodo Amat",
+      "author": "Mark Manson",
+      "review_url": "https://ruangbukusaya.blog/reviews/sebuah-seni-untuk-bersikap-bodo-amat-karya-mark-manson-cara-memilih-masalah-yang",
+      "book_url": "https://ruangbukusaya.blog/books/sebuah-seni-untuk-bersikap-bodo-amat",
+      "source": "Periplus",
+      "periplus_title": "The Subtle Art of Not Giving a F*ck",
+      "edition": "English paperback",
+      "isbn": "9780062641540",
+      "publisher": "HarperOne",
+      "price": "Rp 378.000",
+      "product_url": "https://www.periplus.com/p/9780062641540/the-subtle-art-of-not-giving-a-f-ck",
+      "source_image_url": "https://static.periplus.com/ufXi_h1cHGPyTTRpyswxqG9KLK80BR29qTF5ubG1PARSMdhn9KRAKuYcjNPpP6mbQ--",
+      "width": 500,
+      "height": 500,
+      "trimmed_size": [
+        340,
+        500
+      ],
+      "bytes": 32922,
+      "sha256": "af01b8dea32c6ddee39ac02b55134704ae264807f4d8f8de53a1e4107c7061f0",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/sebuah-seni-untuk-bersikap-bodo-amat-cover.webp",
+        "w400_webp": "covers/sebuah-seni-untuk-bersikap-bodo-amat-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/sebuah-seni-untuk-bersikap-bodo-amat.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/sebuah-seni-untuk-bersikap-bodo-amat.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/sebuah-seni-untuk-bersikap-bodo-amat.jpg",
+        "drive": null,
+        "telegram_file_id": null
+      }
+    },
+    "covers/aroma-karsa.jpg": {
+      "slug": "aroma-karsa",
+      "book_slug": "aroma-karsa",
+      "title": "Aroma Karsa",
+      "author": "Dee Lestari",
+      "review_url": "https://ruangbukusaya.blog/reviews/aroma-karsa-karya-dee-lestari-ulasan-novel-tentang-jati-wesi-puspa-karsa-dan-obs",
+      "status": "missing_on_periplus",
+      "note": "NOT FOUND di Periplus (search author-filtered 0 hasil)"
+    },
+    "covers/rindu.jpg": {
+      "slug": "rindu",
+      "book_slug": "rindu",
+      "title": "Rindu",
+      "author": "Tere Liye",
+      "review_url": "https://ruangbukusaya.blog/reviews/rindu-karya-tere-liye-ulasan-novel-perjalanan-haji-kapal-blitar-holland-1938-ten",
+      "status": "missing_on_periplus",
+      "note": "NOT FOUND di Periplus (0 hasil)"
+    },
+    "covers/dilan-dia-adalah-dilanku-tahun-1990.jpg": {
+      "slug": "dilan-dia-adalah-dilanku-tahun-1990",
+      "book_slug": "dilan-dia-adalah-dilanku-tahun-1990",
+      "title": "Dilan: Dia Adalah Dilanku Tahun 1990",
+      "author": "Pidi Baiq",
+      "review_url": "https://ruangbukusaya.blog/reviews/dilan-dia-adalah-dilanku-tahun-1990-karya-pidi-baiq-cinta-remaja-bandung-yang-bi",
+      "status": "missing_on_periplus",
+      "note": "NOT FOUND di Periplus (0 hasil)"
+    },
+    "covers/filosofi-teras.jpg": {
+      "slug": "filosofi-teras",
+      "book_slug": "filosofi-teras",
+      "title": "Filosofi Teras",
+      "author": "Henry Manampiring",
+      "review_url": "https://ruangbukusaya.blog/reviews/filosofi-teras-dan-macet-di-gatot-subroto",
+      "status": "missing_on_periplus",
+      "note": "NOT FOUND di Periplus (0 hasil)"
+    },
+    "covers/hujan.jpg": {
+      "slug": "hujan",
+      "book_slug": "hujan",
+      "title": "Hujan",
+      "author": "Tere Liye",
+      "review_url": "https://ruangbukusaya.blog/reviews/hujan-buku-yang-saya-baca-sambil-nungguin-anak-les",
+      "status": "missing_on_periplus",
+      "note": "NOT FOUND di Periplus (0 hasil)"
+    }
+  }
 }
