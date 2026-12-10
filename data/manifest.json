@@ -891,5 +891,12 @@
       "status": "missing_on_periplus",
       "note": "NOT FOUND di Periplus (0 hasil)"
     }
+  },
+  "storage_status": {
+    "jsdelivr": "live",
+    "drive": "live (public anyone-reader, verified 2026-12-11)",
+    "vm": "live",
+    "vercel": "pending deploy (connector not connected)",
+    "telegram": "pending channel"
   }
 }
