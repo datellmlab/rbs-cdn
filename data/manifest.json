@@ -7,7 +7,8 @@
     "vercel": "https://rbs-cdn.vercel.app",
     "drive_folder": "https://drive.google.com/drive/folders/1EKzWSMI4hAiUYQaQ8sHw4mNiCsx1qJpI",
     "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn",
-    "telegram": "vault via @milari86_bot (file_id per file)"
+    "telegram": "vault via @milari86_bot (file_id per file)",
+    "cloudflare": "https://rbs-cdn.pages.dev (intended)"
   },
   "files": {
     "covers/21-pelajaran-untuk-abad-ke-21.jpg": {
@@ -1046,7 +1047,8 @@
     "jsdelivr": "live",
     "drive": "live (public anyone-reader, verified 2026-12-11)",
     "vm": "live",
-    "vercel": "pending deploy (connector not connected)",
-    "telegram": "pending channel"
+    "vercel": "pending: connector connected, project creation forbidden (403) - awaiting user creating project rbs-cdn in dashboard",
+    "telegram": "pending channel",
+    "cloudflare": "pending connect (Pages backup package ready)"
   }
 }
