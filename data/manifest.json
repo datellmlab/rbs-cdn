@@ -2010,6 +2010,163 @@
         "drive": "https://lh3.googleusercontent.com/d/1ADU-ZiYTZQw5kdowz-bZoA_t793b-LAm=w1600"
       },
       "drive_id": "1ADU-ZiYTZQw5kdowz-bZoA_t793b-LAm"
+    },
+    "covers/para-priyayi.jpg": {
+      "slug": "para-priyayi",
+      "book_slug": "para-priyayi",
+      "title": "Para Priyayi",
+      "author": "Umar Kayam",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/para-priyayi",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Cloud Books, 2026)",
+      "isbn": "9786238668687",
+      "publisher": "Cloud Books",
+      "price": "Rp115.000",
+      "product_url": "https://www.gramedia.com/products/para-priyayi",
+      "source_image_url": "https://cdn.gramedia.com/uploads/product-metas/caa74i6674.jpeg",
+      "width": 719,
+      "height": 1068,
+      "trimmed_size": [
+        719,
+        1068
+      ],
+      "bytes": 333333,
+      "sha256": "d62032f1f8d37221c46fd56523fbcd4bd93f2d072bf87ce3dab16c5d1fd1e285",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/para-priyayi-cover.webp",
+        "w400_webp": "covers/para-priyayi-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/para-priyayi.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/para-priyayi.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/para-priyayi.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1MzoioRrYDBsCoqSGrTTR30QIbJWpDZjy=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1MzoioRrYDBsCoqSGrTTR30QIbJWpDZjy/view"
+      },
+      "note": "Cover Gramedia edisi Cloud Books 2026 terverifikasi visual 2026-12-11; edisi asli Pustaka Utama Grafiti 1992 (ISBN 9794441864) tidak tersedia bersih di Gramedia/Google Books; kandidat siklus ulasan berikutnya.",
+      "drive_id": "1MzoioRrYDBsCoqSGrTTR30QIbJWpDZjy"
+    },
+    "covers/para-priyayi-hd.jpg": {
+      "slug": "para-priyayi",
+      "book_slug": "para-priyayi",
+      "hd": true,
+      "source": "Gramedia",
+      "width": 719,
+      "height": 1068,
+      "bytes": 333333,
+      "sha256": "d62032f1f8d37221c46fd56523fbcd4bd93f2d072bf87ce3dab16c5d1fd1e285",
+      "variants": {
+        "hd_webp": "covers/para-priyayi-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/para-priyayi-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/para-priyayi-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/para-priyayi-hd.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1acOVZInFWzXqTxBAbH4KAG0yJ_EvpJ1f=w1600"
+      },
+      "drive_id": "1acOVZInFWzXqTxBAbH4KAG0yJ_EvpJ1f"
+    },
+    "covers/burung-burung-manyar.jpg": {
+      "slug": "burung-burung-manyar",
+      "book_slug": "burung-burung-manyar",
+      "title": "Burung-Burung Manyar",
+      "author": "Y.B. Mangunwijaya",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/burung-burung-manyar",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Penerbit Buku Kompas)",
+      "isbn": "9789797098421",
+      "publisher": "Penerbit Buku Kompas",
+      "price": "Rp129.000",
+      "product_url": "https://www.gramedia.com/products/burungburung-manyar",
+      "source_image_url": "https://cdn.gramedia.com/uploads/products/uur3zauvum.jpg",
+      "width": 650,
+      "height": 972,
+      "trimmed_size": [
+        650,
+        972
+      ],
+      "bytes": 77654,
+      "sha256": "75658f98d067865bad6f4f3180a1b493b327ceffa31d57503b518c608737d625",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/burung-burung-manyar-cover.webp",
+        "w400_webp": "covers/burung-burung-manyar-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/burung-burung-manyar.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/burung-burung-manyar.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/burung-burung-manyar.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1_lpzPt5mj9FVcbjHQOod5T_OOOS3CkC4=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1_lpzPt5mj9FVcbjHQOod5T_OOOS3CkC4/view"
+      },
+      "note": "Cover Gramedia edisi Penerbit Buku Kompas terverifikasi visual 2026-12-11 (asli Djambatan 1981); kandidat siklus ulasan berikutnya.",
+      "drive_id": "1_lpzPt5mj9FVcbjHQOod5T_OOOS3CkC4"
+    },
+    "covers/pasung-jiwa.jpg": {
+      "slug": "pasung-jiwa",
+      "book_slug": "pasung-jiwa",
+      "title": "Pasung Jiwa",
+      "author": "Okky Madasari",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/pasung-jiwa",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback, cover baru (Gramedia Pustaka Utama)",
+      "isbn": "9786020652177",
+      "publisher": "Gramedia Pustaka Utama",
+      "price": "Rp99.000",
+      "product_url": "https://www.gramedia.com/products/pasung-jiwa-2",
+      "source_image_url": "https://cdn.gramedia.com/uploads/product-metas/255w7209-v.jpg",
+      "width": 810,
+      "height": 1206,
+      "trimmed_size": [
+        800,
+        1191
+      ],
+      "bytes": 222388,
+      "sha256": "13113c33e2f7f2fe3a78eee789d7f1dc58b313a03e715d14cf1f54303014fc16",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/pasung-jiwa-cover.webp",
+        "w400_webp": "covers/pasung-jiwa-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/pasung-jiwa.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/pasung-jiwa.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/pasung-jiwa.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1TY1Mas8GBfMN6khk_yLnTEPaJfwocFvg=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1TY1Mas8GBfMN6khk_yLnTEPaJfwocFvg/view"
+      },
+      "note": "Cover Gramedia terverifikasi visual 2026-12-11; kandidat siklus ulasan berikutnya.",
+      "drive_id": "1TY1Mas8GBfMN6khk_yLnTEPaJfwocFvg"
+    },
+    "covers/pasung-jiwa-hd.jpg": {
+      "slug": "pasung-jiwa",
+      "book_slug": "pasung-jiwa",
+      "hd": true,
+      "source": "Gramedia",
+      "width": 810,
+      "height": 1206,
+      "bytes": 222388,
+      "sha256": "13113c33e2f7f2fe3a78eee789d7f1dc58b313a03e715d14cf1f54303014fc16",
+      "variants": {
+        "hd_webp": "covers/pasung-jiwa-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/pasung-jiwa-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/pasung-jiwa-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/pasung-jiwa-hd.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1FNHIodd68lQzIl5r8OEgIAcVs6TTSCuN=w1600"
+      },
+      "drive_id": "1FNHIodd68lQzIl5r8OEgIAcVs6TTSCuN"
     }
   },
   "storage_status": {
