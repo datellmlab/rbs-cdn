@@ -2167,6 +2167,84 @@
         "drive": "https://lh3.googleusercontent.com/d/1FNHIodd68lQzIl5r8OEgIAcVs6TTSCuN=w1600"
       },
       "drive_id": "1FNHIodd68lQzIl5r8OEgIAcVs6TTSCuN"
+    },
+    "covers/orang-orang-oetimu.jpg": {
+      "slug": "orang-orang-oetimu",
+      "book_slug": "orang-orang-oetimu",
+      "title": "Orang-Orang Oetimu",
+      "author": "Felix K. Nesi",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/orang-orang-oetimu",
+      "source": "Perjamuan Buku",
+      "periplus_title": null,
+      "edition": "Indonesian paperback, cover baru (Marjin Kiri)",
+      "isbn": "9789791260893",
+      "publisher": "Marjin Kiri",
+      "price": "Rp75.000",
+      "product_url": "https://perjamuanbuku.com/books/orang-orang-oetimu/",
+      "source_image_url": "https://perjamuanbuku.com/wp-content/uploads/2024/11/OETIMU-Frontcover.webp",
+      "width": 649,
+      "height": 943,
+      "trimmed_size": [
+        649,
+        943
+      ],
+      "bytes": 302941,
+      "sha256": "917822f8013a5e7295170b57e60ec80627171195035ce90a56da3ea6f0660036",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/orang-orang-oetimu-cover.webp",
+        "w400_webp": "covers/orang-orang-oetimu-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/orang-orang-oetimu.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/orang-orang-oetimu.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/orang-orang-oetimu.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1QkNKQqjtuLSLqSd5tQuwAgj7X97HeKYr=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1QkNKQqjtuLSLqSd5tQuwAgj7X97HeKYr/view"
+      },
+      "note": "Cover baru (cetakan 2020+) dari Perjamuan Buku, terverifikasi visual 2026-12-11; file HD ≥1000px tidak tersedia di sumber resmi (situs Marjin Kiri & Gramedia tidak punya halaman produk buku ini; Google Books hanya placeholder). Kandidat siklus ulasan berikutnya atas permintaan Chacha.",
+      "drive_id": "1QkNKQqjtuLSLqSd5tQuwAgj7X97HeKYr"
+    },
+    "covers/mati-baik-baik-kawan.jpg": {
+      "slug": "mati-baik-baik-kawan",
+      "book_slug": "mati-baik-baik-kawan",
+      "title": "Mati Baik-Baik, Kawan",
+      "author": "Martin Aleida",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/mati-baik-baik-kawan",
+      "source": "Ultimus",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Ultimus, cetakan 1 Januari 2014)",
+      "isbn": "9786028331326",
+      "publisher": "Ultimus",
+      "price": "Rp40.000",
+      "product_url": "https://ultimus-online.com/index.php/toko-buku/terbitan-ultimus/product/138-mati-baik-baik-kawan",
+      "source_image_url": "https://ultimus-online.com/components/com_mijoshop/opencart/image/catalog/2020/aamati.png",
+      "width": 345,
+      "height": 500,
+      "trimmed_size": [
+        345,
+        500
+      ],
+      "bytes": 66010,
+      "sha256": "0b569361393750c38f873e6dc9c130ba1f70caf15c59c1258111492f14fe6bcb",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/mati-baik-baik-kawan-cover.webp",
+        "w400_webp": "covers/mati-baik-baik-kawan-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/mati-baik-baik-kawan.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/mati-baik-baik-kawan.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/mati-baik-baik-kawan.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/14h-ldN13ijDva2dWE1ekomvdeRi--E-X=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/14h-ldN13ijDva2dWE1ekomvdeRi--E-X/view"
+      },
+      "note": "Cover dari toko resmi penerbit Ultimus, terverifikasi visual 2026-12-11; file terbesar penerbit 345x500 (di bawah HD, tidak ada sumber resmi lebih besar). Terbit pertama Akar Indonesia 2009. Kandidat siklus ulasan berikutnya atas permintaan Chacha.",
+      "drive_id": "14h-ldN13ijDva2dWE1ekomvdeRi--E-X"
     }
   },
   "storage_status": {
