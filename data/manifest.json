@@ -1951,6 +1951,65 @@
       },
       "note": "Cover Gramedia reissue Grasindo 2025 terverifikasi visual 2026-12-11; cover edisi lama (9786023754847/9786020664811) tidak tersedia bersih di Gramedia/Google Books; slot 15 Des 2026 pagi.",
       "drive_id": "1psIWTqx93qtKkX8PwFmh7KsMpQ_ibLSb"
+    },
+    "covers/ziarah.jpg": {
+      "slug": "ziarah",
+      "book_slug": "ziarah",
+      "title": "Ziarah",
+      "author": "Iwan Simatupang",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/ziarah",
+      "source": "Google Books",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Noura Books, 2017)",
+      "isbn": "9786023853342",
+      "publisher": "Noura Books",
+      "price": null,
+      "product_url": "https://books.google.co.id/books?id=0Kk4DwAAQBAJ&hl=id&source=gbs_navlinks_s",
+      "source_image_url": "https://books.google.com/books/content?vid=ISBN9786023853342&printsec=frontcover&img=1&zoom=0",
+      "width": 1000,
+      "height": 1527,
+      "trimmed_size": [
+        800,
+        1222
+      ],
+      "bytes": 166136,
+      "sha256": "fd248b8d7b04612976eb668c6d1fbca7f23073577b4ee2c6ba2668d04aa0debc",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/ziarah-cover.webp",
+        "w400_webp": "covers/ziarah-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/ziarah.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/ziarah.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/ziarah.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1YFYDpIrUHjN8vIrKrtd7auS66m1haxAA=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1YFYDpIrUHjN8vIrKrtd7auS66m1haxAA/view"
+      },
+      "note": "Cover Noura Books 2017 dari Google Books, terverifikasi visual tanpa watermark 2026-12-11; kandidat siklus ulasan berikutnya.",
+      "drive_id": "1YFYDpIrUHjN8vIrKrtd7auS66m1haxAA"
+    },
+    "covers/ziarah-hd.jpg": {
+      "slug": "ziarah",
+      "book_slug": "ziarah",
+      "hd": true,
+      "source": "Google Books",
+      "width": 1544,
+      "height": 2355,
+      "bytes": 210157,
+      "sha256": "930972748380445f7fd742f381e3786b8d587682fbda039c85be891bc17fd5d4",
+      "variants": {
+        "hd_webp": "covers/ziarah-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/ziarah-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/ziarah-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/ziarah-hd.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1ADU-ZiYTZQw5kdowz-bZoA_t793b-LAm=w1600"
+      },
+      "drive_id": "1ADU-ZiYTZQw5kdowz-bZoA_t793b-LAm"
     }
   },
   "storage_status": {
