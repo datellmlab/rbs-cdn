@@ -1520,6 +1520,124 @@
         "drive": "https://lh3.googleusercontent.com/d/1nRvFU-sa-oaFRc6YSAJIaDW6YXOpChOB=w1600"
       },
       "drive_id": "1nRvFU-sa-oaFRc6YSAJIaDW6YXOpChOB"
+    },
+    "covers/jalan-tak-ada-ujung.jpg": {
+      "slug": "jalan-tak-ada-ujung",
+      "book_slug": "jalan-tak-ada-ujung",
+      "title": "Jalan Tak Ada Ujung",
+      "author": "Mochtar Lubis",
+      "review_url": "https://ruangbukusaya.blog/reviews/jalan-tak-ada-ujung-karya-mochtar-lubis-ulasan-novel-tentang-guru-isa-ketakutan-",
+      "book_url": "https://ruangbukusaya.blog/books/jalan-tak-ada-ujung",
+      "source": "Google Books",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Yayasan Pustaka Obor Indonesia)",
+      "isbn": "9789794611067",
+      "publisher": "Yayasan Pustaka Obor Indonesia",
+      "price": null,
+      "product_url": "https://www.google.co.id/books/edition/Jalan_tak_ada_ujung/MdnhUtfR7pMC?hl=id&sa=X&ved=2ahUKEwjMsPeT7rKXAxUJjokEHXyxF1IQiKUDegQIFhAD",
+      "source_image_url": "https://books.google.com/books/content?vid=ISBN9789794611067&printsec=frontcover&img=1&zoom=0",
+      "width": 1217,
+      "height": 2014,
+      "trimmed_size": [
+        800,
+        1324
+      ],
+      "bytes": 180193,
+      "sha256": "28dc4ac15fa995378964a57d14722ac62ab0746b54937237b0527e5b77f09aac",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/jalan-tak-ada-ujung-cover.webp",
+        "w400_webp": "covers/jalan-tak-ada-ujung-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/jalan-tak-ada-ujung.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/jalan-tak-ada-ujung.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/jalan-tak-ada-ujung.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/14asyON7rJX6MxF0pi-JMyeI0Hs_e6h5o=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/14asyON7rJX6MxF0pi-JMyeI0Hs_e6h5o/view"
+      },
+      "note": "Cover edisi Obor dari Google Books, terverifikasi visual tanpa watermark 2026-12-11; ulasan terbit 11 Des 2026 pagi sebelum cover masuk CDN.",
+      "drive_id": "14asyON7rJX6MxF0pi-JMyeI0Hs_e6h5o"
+    },
+    "covers/jalan-tak-ada-ujung-hd.jpg": {
+      "slug": "jalan-tak-ada-ujung",
+      "book_slug": "jalan-tak-ada-ujung",
+      "hd": true,
+      "source": "Google Books",
+      "width": 1217,
+      "height": 2014,
+      "bytes": 180193,
+      "sha256": "28dc4ac15fa995378964a57d14722ac62ab0746b54937237b0527e5b77f09aac",
+      "variants": {
+        "hd_webp": "covers/jalan-tak-ada-ujung-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/jalan-tak-ada-ujung-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/jalan-tak-ada-ujung-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/jalan-tak-ada-ujung-hd.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1BggJNg8wZVSR6LNVCrSoqXHlW5ovqiBl=w1600"
+      },
+      "drive_id": "1BggJNg8wZVSR6LNVCrSoqXHlW5ovqiBl"
+    },
+    "covers/pada-sebuah-kapal.jpg": {
+      "slug": "pada-sebuah-kapal",
+      "book_slug": "pada-sebuah-kapal",
+      "title": "Pada Sebuah Kapal",
+      "author": "Nh. Dini",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/pada-sebuah-kapal",
+      "source": "Google Books",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Gramedia Pustaka Utama)",
+      "isbn": "9789792249729",
+      "publisher": "Gramedia Pustaka Utama",
+      "price": null,
+      "product_url": "https://www.google.co.id/books/edition/_/VqNkAAAAMAAJ?hl=id&sa=X&ved=2ahUKEwiAkYjL37eXAxVblIkEHZTlPF0Q7_IDegQICxAE",
+      "source_image_url": "https://books.google.com/books/content?vid=ISBN9789792249729&printsec=frontcover&img=1&zoom=0",
+      "width": 1000,
+      "height": 1574,
+      "trimmed_size": [
+        800,
+        1259
+      ],
+      "bytes": 315879,
+      "sha256": "7687d0aefa66cc9ff9e3f6a81dbe291d09fdc474f994147b45d81b160ec12c3a",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/pada-sebuah-kapal-cover.webp",
+        "w400_webp": "covers/pada-sebuah-kapal-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/pada-sebuah-kapal.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/pada-sebuah-kapal.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/pada-sebuah-kapal.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1ZKBp6PWf3O88ycW3kUEylevCaVWjj8W4=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1ZKBp6PWf3O88ycW3kUEylevCaVWjj8W4/view"
+      },
+      "note": "Cover GPU dari Google Books, terverifikasi visual tanpa watermark 2026-12-11; disiapkan sebelum slot ulasan siang 11 Des 2026.",
+      "drive_id": "1ZKBp6PWf3O88ycW3kUEylevCaVWjj8W4"
+    },
+    "covers/pada-sebuah-kapal-hd.jpg": {
+      "slug": "pada-sebuah-kapal",
+      "book_slug": "pada-sebuah-kapal",
+      "hd": true,
+      "source": "Google Books",
+      "width": 2109,
+      "height": 3319,
+      "bytes": 895141,
+      "sha256": "1928a4630e68ed8d5e14695e4535b8ebd65547c0de99b169f34d6ee4701f273a",
+      "variants": {
+        "hd_webp": "covers/pada-sebuah-kapal-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/pada-sebuah-kapal-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/pada-sebuah-kapal-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/pada-sebuah-kapal-hd.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/17YYFwLLcO-etI3UtvfTPfgVpjxTyHORL=w1600"
+      },
+      "drive_id": "17YYFwLLcO-etI3UtvfTPfgVpjxTyHORL"
     }
   },
   "storage_status": {
