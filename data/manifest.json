@@ -1638,6 +1638,319 @@
         "drive": "https://lh3.googleusercontent.com/d/17YYFwLLcO-etI3UtvfTPfgVpjxTyHORL=w1600"
       },
       "drive_id": "17YYFwLLcO-etI3UtvfTPfgVpjxTyHORL"
+    },
+    "covers/bedil-kuman-baja.jpg": {
+      "slug": "bedil-kuman-baja",
+      "book_slug": "bedil-kuman-baja",
+      "title": "Bedil, Kuman, & Baja",
+      "author": "Jared Diamond",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/bedil-kuman-baja",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (KPG)",
+      "isbn": "9786024241384",
+      "publisher": "Kepustakaan Populer Gramedia",
+      "price": "Rp165.000",
+      "product_url": "https://www.gramedia.com/products/guns-germs-steel-new",
+      "source_image_url": "https://cdn.gramedia.com/uploads/items/9786024241384_guns_-germs-_-steel-_new_.jpg",
+      "width": 650,
+      "height": 968,
+      "trimmed_size": [
+        650,
+        968
+      ],
+      "bytes": 55231,
+      "sha256": "1f15d24d645e264f15007f9dd25bfe0136667f4ec931efed3dee7169124fc2a1",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/bedil-kuman-baja-cover.webp",
+        "w400_webp": "covers/bedil-kuman-baja-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/bedil-kuman-baja.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/bedil-kuman-baja.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/bedil-kuman-baja.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1mNJV7-y-HGS4jSYEdO4pmSWsdaLy4Qsr=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1mNJV7-y-HGS4jSYEdO4pmSWsdaLy4Qsr/view"
+      },
+      "note": "Cover Gramedia (judul Inggris Guns, Germs & Steel dengan subjudul Indonesia), terverifikasi visual 2026-12-11; disiapkan untuk slot ulasan 12 Des 2026 pagi.",
+      "drive_id": "1mNJV7-y-HGS4jSYEdO4pmSWsdaLy4Qsr"
+    },
+    "covers/you-do-you.jpg": {
+      "slug": "you-do-you",
+      "book_slug": "you-do-you",
+      "title": "You Do You: Discovering Life through Experiments & Self-Awareness",
+      "author": "Fellexandro Ruby",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/you-do-you",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Gramedia Pustaka Utama)",
+      "isbn": "9786020649344",
+      "publisher": "Gramedia Pustaka Utama",
+      "price": "Rp128.000",
+      "product_url": "https://www.gramedia.com/products/you-do-you-discovering-life-through-experiments-self-awareness",
+      "source_image_url": "https://cdn.gramedia.com/uploads/picture_meta/2023/6/16/y3sd5cbky6xx4pdkipmeic.jpeg",
+      "width": 650,
+      "height": 972,
+      "trimmed_size": [
+        650,
+        972
+      ],
+      "bytes": 243283,
+      "sha256": "19e7194a7c7287dcded641512639567557cf9c78f8cb7b33aff0b40fd0222974",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/you-do-you-cover.webp",
+        "w400_webp": "covers/you-do-you-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/you-do-you.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/you-do-you.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/you-do-you.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1EWXCfwld11L9KvLeRk5SuJjUGGWA_YTA=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1EWXCfwld11L9KvLeRk5SuJjUGGWA_YTA/view"
+      },
+      "note": "Cover Gramedia terverifikasi visual 2026-12-11; ISBN halaman Gramedia 9786020649344 (antrian mencatat 9786020649351); disiapkan untuk slot 13 Des 2026 pagi.",
+      "drive_id": "1EWXCfwld11L9KvLeRk5SuJjUGGWA_YTA"
+    },
+    "covers/gadis-kretek.jpg": {
+      "slug": "gadis-kretek",
+      "book_slug": "gadis-kretek",
+      "title": "Gadis Kretek",
+      "author": "Ratih Kumala",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/gadis-kretek",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback, Cover Baru 2019 (Gramedia Pustaka Utama)",
+      "isbn": "9789792281415",
+      "publisher": "Gramedia Pustaka Utama",
+      "price": "Rp75.000",
+      "product_url": "https://www.gramedia.com/products/gadis-kretek-cover-baru-2019",
+      "source_image_url": "https://cdn.gramedia.com/uploads/items/9789792281415_Gadis_Kretek_.jpg",
+      "width": 650,
+      "height": 974,
+      "trimmed_size": [
+        650,
+        974
+      ],
+      "bytes": 573006,
+      "sha256": "48fc6ac6373c04958ac40aee5f399569aeea783faf56c5c7789fedde3725210f",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/gadis-kretek-cover.webp",
+        "w400_webp": "covers/gadis-kretek-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/gadis-kretek.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/gadis-kretek.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/gadis-kretek.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1MIsHzYEzfTeaxgkrdtc52qsIx3DGRYsV=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1MIsHzYEzfTeaxgkrdtc52qsIx3DGRYsV/view"
+      },
+      "note": "Cover Gramedia edisi Cover Baru 2019 (bukan edisi Netflix), terverifikasi visual 2026-12-11; slot 13 Des 2026 siang.",
+      "drive_id": "1MIsHzYEzfTeaxgkrdtc52qsIx3DGRYsV"
+    },
+    "covers/neksus.jpg": {
+      "slug": "neksus",
+      "book_slug": "neksus",
+      "title": "Neksus",
+      "author": "Yuval Noah Harari",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/neksus",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (KPG)",
+      "isbn": "9786231343635",
+      "publisher": "Kepustakaan Populer Gramedia",
+      "price": "Rp150.000",
+      "product_url": "https://www.gramedia.com/products/neksus",
+      "source_image_url": "https://cdn.gramedia.com/uploads/product-metas/uv8zeex12z.jpg",
+      "width": 650,
+      "height": 997,
+      "trimmed_size": [
+        650,
+        997
+      ],
+      "bytes": 78041,
+      "sha256": "832186e6b6dcb3342ce75639e2cfacc34229f813d926d4daaf67bd9ea4835ebc",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/neksus-cover.webp",
+        "w400_webp": "covers/neksus-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/neksus.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/neksus.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/neksus.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1J74z0AuHH-CTqMBvwVLsfglFOnqY1Hok=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1J74z0AuHH-CTqMBvwVLsfglFOnqY1Hok/view"
+      },
+      "note": "Cover Gramedia edisi Indonesia terverifikasi visual 2026-12-11; ISBN halaman Gramedia 9786231343635 (antrian mencatat 9786231343628); slot 14 Des 2026 siang.",
+      "drive_id": "1J74z0AuHH-CTqMBvwVLsfglFOnqY1Hok"
+    },
+    "covers/tanah-air-yang-hilang.jpg": {
+      "slug": "tanah-air-yang-hilang",
+      "book_slug": "tanah-air-yang-hilang",
+      "title": "Tanah Air yang Hilang",
+      "author": "Martin Aleida",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/tanah-air-yang-hilang",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Penerbit Buku Kompas)",
+      "isbn": "9786024122874",
+      "publisher": "Penerbit Buku Kompas",
+      "price": "Rp118.000",
+      "product_url": "https://www.gramedia.com/products/tanah-air-yang-hilang-1",
+      "source_image_url": "https://cdn.gramedia.com/uploads/product-metas/xyr1c6na1-.jpg",
+      "width": 650,
+      "height": 1029,
+      "trimmed_size": [
+        650,
+        1029
+      ],
+      "bytes": 607720,
+      "sha256": "89c8f82275ddf4de8b2c544d1c6c42f54fdf12d359072c95b20440bde367a472",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/tanah-air-yang-hilang-cover.webp",
+        "w400_webp": "covers/tanah-air-yang-hilang-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/tanah-air-yang-hilang.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/tanah-air-yang-hilang.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/tanah-air-yang-hilang.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1ss1XbHR_2stsUGJncF7-QW3cfHKYfsII=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1ss1XbHR_2stsUGJncF7-QW3cfHKYfsII/view"
+      },
+      "note": "Cover Gramedia terverifikasi visual 2026-12-11; slot 12 Des 2026 siang.",
+      "drive_id": "1ss1XbHR_2stsUGJncF7-QW3cfHKYfsII"
+    },
+    "covers/tanah-air-yang-hilang-hd.jpg": {
+      "slug": "tanah-air-yang-hilang",
+      "book_slug": "tanah-air-yang-hilang",
+      "hd": true,
+      "source": "Gramedia",
+      "width": 650,
+      "height": 1029,
+      "bytes": 607720,
+      "sha256": "89c8f82275ddf4de8b2c544d1c6c42f54fdf12d359072c95b20440bde367a472",
+      "variants": {
+        "hd_webp": "covers/tanah-air-yang-hilang-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/tanah-air-yang-hilang-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/tanah-air-yang-hilang-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/tanah-air-yang-hilang-hd.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1hDKzEPDTN8Y2sM0BRZlyXzMLnL8SG8eg=w1600"
+      },
+      "drive_id": "1hDKzEPDTN8Y2sM0BRZlyXzMLnL8SG8eg"
+    },
+    "covers/negeri-senja.jpg": {
+      "slug": "negeri-senja",
+      "book_slug": "negeri-senja",
+      "title": "Negeri Senja",
+      "author": "Seno Gumira Ajidarma",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/negeri-senja",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback, Cover Baru 2017 (KPG)",
+      "isbn": "9786024244101",
+      "publisher": "Kepustakaan Populer Gramedia",
+      "price": "Rp75.000",
+      "product_url": "https://www.gramedia.com/products/negeri-senja-cover-baru-2017",
+      "source_image_url": "https://cdn.gramedia.com/uploads/items/9786024244101_Negeri-Senja---Cover-Baru-2017.jpg",
+      "width": 1000,
+      "height": 1477,
+      "trimmed_size": [
+        800,
+        1181
+      ],
+      "bytes": 239390,
+      "sha256": "d172344999160e57fc8210d23523e30909c9cb2c9e3e383ac34f6498fe9609d3",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/negeri-senja-cover.webp",
+        "w400_webp": "covers/negeri-senja-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/negeri-senja.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/negeri-senja.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/negeri-senja.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1yjfHDiK8xRZ-_tkntXG0uRA5iSrmsYLA=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1yjfHDiK8xRZ-_tkntXG0uRA5iSrmsYLA/view"
+      },
+      "note": "Cover Gramedia edisi Cover Baru 2017 terverifikasi visual 2026-12-11; ISBN edisi ini 9786024244101 (antrian mencatat edisi lama 9789799023964); slot 14 Des 2026 pagi.",
+      "drive_id": "1yjfHDiK8xRZ-_tkntXG0uRA5iSrmsYLA"
+    },
+    "covers/negeri-senja-hd.jpg": {
+      "slug": "negeri-senja",
+      "book_slug": "negeri-senja",
+      "hd": true,
+      "source": "Gramedia",
+      "width": 1680,
+      "height": 2481,
+      "bytes": 463817,
+      "sha256": "de3e656c042e4f26db0f6565c3fc77f08858440de8dcdcb680e269e3208f56e8",
+      "variants": {
+        "hd_webp": "covers/negeri-senja-hd.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/negeri-senja-hd.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/negeri-senja-hd.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/negeri-senja-hd.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/18QLkv3Ppr1vU7saceW7sUDMMf_BuzKqJ=w1600"
+      },
+      "drive_id": "18QLkv3Ppr1vU7saceW7sUDMMf_BuzKqJ"
+    },
+    "covers/jakarta-sebelum-pagi.jpg": {
+      "slug": "jakarta-sebelum-pagi",
+      "book_slug": "jakarta-sebelum-pagi",
+      "title": "Jakarta Sebelum Pagi",
+      "author": "Ziggy Zezsyazeoviennazabrizkie",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/jakarta-sebelum-pagi",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback, reissue 2025 (Grasindo)",
+      "isbn": "9786020531373",
+      "publisher": "Grasindo",
+      "price": "Rp95.000",
+      "product_url": "https://www.gramedia.com/products/jakarta-sebelum-pagi-3",
+      "source_image_url": "https://cdn.gramedia.com/uploads/products/mpl-ukkr8-.png",
+      "width": 650,
+      "height": 949,
+      "trimmed_size": [
+        650,
+        949
+      ],
+      "bytes": 150378,
+      "sha256": "159b4cdca3700946863ac37d73f81b1acb350cd0098bc85d56f6aba4d7f1698e",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/jakarta-sebelum-pagi-cover.webp",
+        "w400_webp": "covers/jakarta-sebelum-pagi-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/jakarta-sebelum-pagi.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/jakarta-sebelum-pagi.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/jakarta-sebelum-pagi.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1psIWTqx93qtKkX8PwFmh7KsMpQ_ibLSb=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1psIWTqx93qtKkX8PwFmh7KsMpQ_ibLSb/view"
+      },
+      "note": "Cover Gramedia reissue Grasindo 2025 terverifikasi visual 2026-12-11; cover edisi lama (9786023754847/9786020664811) tidak tersedia bersih di Gramedia/Google Books; slot 15 Des 2026 pagi.",
+      "drive_id": "1psIWTqx93qtKkX8PwFmh7KsMpQ_ibLSb"
     }
   },
   "storage_status": {
