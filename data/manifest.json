@@ -1,7 +1,7 @@
 {
   "name": "RBS CDN",
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "storages": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public",
     "vercel": "https://rbs-cdn.vercel.app",
@@ -1644,7 +1644,7 @@
       "book_slug": "bedil-kuman-baja",
       "title": "Bedil, Kuman, & Baja",
       "author": "Jared Diamond",
-      "review_url": null,
+      "review_url": "https://ruangbukusaya.blog/reviews/bedil-kuman-baja-karya-jared-diamond-ulasan-geografi-pertanian-dan-ketimpangan-p",
       "book_url": "https://ruangbukusaya.blog/books/bedil-kuman-baja",
       "source": "Gramedia",
       "periplus_title": null,
