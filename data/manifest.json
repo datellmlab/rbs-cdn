@@ -2253,22 +2253,22 @@
       "author": "Pramoedya Ananta Toer",
       "review_url": "https://ruangbukusaya.blog/reviews/bumi-manusia-gema-suara-pribumi-di-persimpangan-era-kolonial",
       "book_url": "https://ruangbukusaya.blog/books/bumi-manusia",
-      "source": "Gramedia",
+      "source": "MyBest",
       "periplus_title": null,
-      "edition": "Indonesian paperback, edisi Seabad Pramoedya Ananta Toer 1925-2025 (Lentera Dipantara)",
+      "edition": "Indonesian paperback, edisi klasik Lentera Dipantara (ilustrasi Ong Hari Wahyu)",
       "isbn": null,
       "publisher": "Lentera Dipantara",
       "price": null,
-      "product_url": "https://www.gramedia.com/products/bumi-manusia-2",
-      "source_image_url": "https://www.gramedia.com/blog/content/images/2025/02/Bumi-Manusia.png",
-      "width": 670,
-      "height": 990,
+      "product_url": "https://id.my-best.com/136954",
+      "source_image_url": "https://img.id.my-best.com/product_images/d82b2b51b45a24f0118cff5a726acc94.jpeg",
+      "width": 684,
+      "height": 1024,
       "trimmed_size": [
-        670,
-        990
+        684,
+        1024
       ],
-      "bytes": 56357,
-      "sha256": "8bbb3ce5a03c2f0d1841f8e9784cff61b249fe27c7a405e51e88745342a60f83",
+      "bytes": 319134,
+      "sha256": "15126e0cb7936b7345b5f3035a1f5afa8e9e794a70b155b3ff5ee52b1a4cab1c",
       "mime": "image/jpeg",
       "variants": {
         "cover_webp": "covers/bumi-manusia-lentera-cover.webp",
@@ -2283,7 +2283,7 @@
         "drive_view": "https://drive.google.com/file/d/1i4Q8XGWtKLbPMYJKCV-lDq8rSOOAhrRc/view"
       },
       "drive_id": "1i4Q8XGWtKLbPMYJKCV-lDq8rSOOAhrRc",
-      "note": "Sampul biru tipografi edisi Seabad Pram 2025, imprint Lentera Dipantara terverifikasi visual di sampul; file resmi Gramedia 670px. Sampul klasik ilustrasi Lentera (Ong Hari Wahyu) HD resmi tidak ditemukan untuk keempatnya per 12 Des 2026."
+      "note": "Sampul klasik Lentera Dipantara (ilustrasi Ong Hari Wahyu), listing MyBest menyebut Lentera Dipantara 2005; padding putih file sumber dipotong ke tepi sampul. Sedikit pantulan plastik di bagian bawah. Diganti dari edisi Seabad 12 Des 2026 atas arahan Chacha (cover rilisan pertama/klasik)."
     },
     "covers/anak-semua-bangsa-lentera.jpg": {
       "slug": "anak-semua-bangsa-lentera",
@@ -2292,22 +2292,22 @@
       "author": "Pramoedya Ananta Toer",
       "review_url": "https://ruangbukusaya.blog/reviews/anak-semua-bangsa-patah-hati-dan-kekosongan",
       "book_url": "https://ruangbukusaya.blog/books/anak-semua-bangsa",
-      "source": "Gramedia",
+      "source": "Scribd (scan sampul)",
       "periplus_title": null,
-      "edition": "Indonesian paperback, edisi Seabad Pramoedya Ananta Toer 1925-2025 (Lentera Dipantara)",
+      "edition": "Indonesian paperback, edisi klasik Lentera Dipantara (ilustrasi Ong Hari Wahyu)",
       "isbn": null,
       "publisher": "Lentera Dipantara",
       "price": null,
-      "product_url": "https://www.gramedia.com/blog/tetralogi-buru-pramoedya-ananta-toer/",
-      "source_image_url": "https://www.gramedia.com/blog/content/images/2025/02/Anak-Semua-Bangsa.png",
-      "width": 670,
-      "height": 984,
+      "product_url": "https://id.scribd.com/document/409264366/Anak-Semua-Bangsa-pdf",
+      "source_image_url": "https://imgv2-1-f.scribdassets.com/img/document/409264366/original/b49831a105/1?v=1",
+      "width": 768,
+      "height": 1024,
       "trimmed_size": [
-        670,
-        984
+        768,
+        1024
       ],
-      "bytes": 61648,
-      "sha256": "8afc3e44c8010096dff8691bbe73701fbf5f16e18384210512b6d4fffc0ab9b6",
+      "bytes": 244658,
+      "sha256": "c039460b019e46f12aee32ee25bb15dc10d278549a7ec66acc067d3ad26f23c7",
       "mime": "image/jpeg",
       "variants": {
         "cover_webp": "covers/anak-semua-bangsa-lentera-cover.webp",
@@ -2322,7 +2322,7 @@
         "drive_view": "https://drive.google.com/file/d/1knV8dDlgixts3InluJKLKkl9mq3IETWJ/view"
       },
       "drive_id": "1knV8dDlgixts3InluJKLKkl9mq3IETWJ",
-      "note": "Sampul biru tipografi edisi Seabad Pram 2025, imprint Lentera Dipantara terverifikasi visual di sampul; file resmi Gramedia 670px. Sampul klasik ilustrasi Lentera (Ong Hari Wahyu) HD resmi tidak ditemukan untuk keempatnya per 12 Des 2026."
+      "note": "Sampul klasik Lentera Dipantara (Ong Hari Wahyu), cetakan 13 Sep 2011, ISBN 979-97312-4-0. Scan halaman sampul dokumen Scribd."
     },
     "covers/jejak-langkah-lentera.jpg": {
       "slug": "jejak-langkah-lentera",
@@ -2331,22 +2331,22 @@
       "author": "Pramoedya Ananta Toer",
       "review_url": "https://ruangbukusaya.blog/reviews/jejak-langkah-karya-pramoedya-ananta-toer-minke-mengorganisasi-perlawanan-tanpa-",
       "book_url": "https://ruangbukusaya.blog/books/jejak-langkah",
-      "source": "Gramedia",
+      "source": "archive.org (scan sampul)",
       "periplus_title": null,
-      "edition": "Indonesian paperback, edisi Seabad Pramoedya Ananta Toer 1925-2025 (Lentera Dipantara)",
+      "edition": "Indonesian paperback, edisi klasik Lentera Dipantara (ilustrasi Ong Hari Wahyu)",
       "isbn": null,
       "publisher": "Lentera Dipantara",
       "price": null,
-      "product_url": "https://www.gramedia.com/blog/tetralogi-buru-pramoedya-ananta-toer/",
-      "source_image_url": "https://www.gramedia.com/blog/content/images/2025/02/Jejak-Langkah.png",
-      "width": 667,
-      "height": 986,
+      "product_url": "https://archive.org/details/pramoedya-ananta-toer-ebook-indonesia",
+      "source_image_url": null,
+      "width": 1000,
+      "height": 1529,
       "trimmed_size": [
-        667,
-        986
+        1000,
+        1529
       ],
-      "bytes": 56673,
-      "sha256": "648a04b956e0d6c164d3f2e7584d0b8ae785c90c4769b9e4d75d5b231bd9f3ac",
+      "bytes": 291647,
+      "sha256": "6fba5eb9500dc7cd55b06a783a4aded925c56e01d29a323c517117b3895f18c3",
       "mime": "image/jpeg",
       "variants": {
         "cover_webp": "covers/jejak-langkah-lentera-cover.webp",
@@ -2361,7 +2361,7 @@
         "drive_view": "https://drive.google.com/file/d/1pqgXfjDt7po-A-FLHxrKkYfrGQISdrC2/view"
       },
       "drive_id": "1pqgXfjDt7po-A-FLHxrKkYfrGQISdrC2",
-      "note": "Sampul biru tipografi edisi Seabad Pram 2025, imprint Lentera Dipantara terverifikasi visual di sampul; file resmi Gramedia 670px. Sampul klasik ilustrasi Lentera (Ong Hari Wahyu) HD resmi tidak ditemukan untuk keempatnya per 12 Des 2026."
+      "note": "Sampul klasik Lentera Dipantara (Ong Hari Wahyu), cetakan 9 Feb 2012, ISBN 979-97312-5-9. Diekstrak dari gambar halaman pertama PDF archive.org."
     },
     "covers/rumah-kaca-lentera.jpg": {
       "slug": "rumah-kaca-lentera",
@@ -2370,22 +2370,22 @@
       "author": "Pramoedya Ananta Toer",
       "review_url": "https://ruangbukusaya.blog/reviews/rumah-kaca-karya-pramoedya-ananta-toer-ulasan-penutup-tetralogi-buru-tentang-pen",
       "book_url": "https://ruangbukusaya.blog/books/rumah-kaca",
-      "source": "Gramedia",
+      "source": "Scribd (scan sampul)",
       "periplus_title": null,
-      "edition": "Indonesian paperback, edisi Seabad Pramoedya Ananta Toer 1925-2025 (Lentera Dipantara)",
+      "edition": "Indonesian paperback, edisi klasik Lentera Dipantara (ilustrasi Ong Hari Wahyu)",
       "isbn": null,
       "publisher": "Lentera Dipantara",
       "price": null,
-      "product_url": "https://www.gramedia.com/blog/tetralogi-buru-pramoedya-ananta-toer/",
-      "source_image_url": "https://www.gramedia.com/blog/content/images/2025/02/Rumah-Kaca.png",
-      "width": 668,
-      "height": 983,
+      "product_url": "https://id.scribd.com/document/444117259/4-Pramoedya-Ananta-Toer-Rumah-Kaca-pdf",
+      "source_image_url": "https://imgv2-2-f.scribdassets.com/img/document/444117259/original/c6bae68cc5/1?v=1",
+      "width": 768,
+      "height": 1024,
       "trimmed_size": [
-        668,
-        983
+        768,
+        1024
       ],
-      "bytes": 54773,
-      "sha256": "793213eb066a0e1efe9b9a1d25640575987c4235d845e2cac8047b74fbde78b2",
+      "bytes": 185894,
+      "sha256": "1d02512fbfe90c33dbf59b0db85da9ca99f81ebdd1d4245e8b9e9ff9b08cdc79",
       "mime": "image/jpeg",
       "variants": {
         "cover_webp": "covers/rumah-kaca-lentera-cover.webp",
@@ -2400,7 +2400,7 @@
         "drive_view": "https://drive.google.com/file/d/1vGHiP7LNHcgpfvybGVGE539enQzHBdbz/view"
       },
       "drive_id": "1vGHiP7LNHcgpfvybGVGE539enQzHBdbz",
-      "note": "Sampul biru tipografi edisi Seabad Pram 2025, imprint Lentera Dipantara terverifikasi visual di sampul; file resmi Gramedia 670px. Sampul klasik ilustrasi Lentera (Ong Hari Wahyu) HD resmi tidak ditemukan untuk keempatnya per 12 Des 2026."
+      "note": "Sampul klasik Lentera Dipantara (Ong Hari Wahyu), cetakan 9 Sep 2011, ISBN 979-97312-6-7. Scan halaman sampul dokumen Scribd."
     }
   },
   "storage_status": {
