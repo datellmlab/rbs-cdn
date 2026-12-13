@@ -1,7 +1,7 @@
 {
   "name": "RBS CDN",
   "version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "storages": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public",
     "vercel": "https://rbs-cdn.vercel.app",
@@ -1683,8 +1683,8 @@
       "book_slug": "you-do-you",
       "title": "You Do You: Discovering Life through Experiments & Self-Awareness",
       "author": "Fellexandro Ruby",
-      "review_url": null,
-      "book_url": "https://ruangbukusaya.blog/books/you-do-you",
+      "review_url": "https://ruangbukusaya.blog/reviews/you-do-you-karya-fellexandro-ruby-ulasan-ikigai-quarter-life-crisis-dan-eksperim",
+      "book_url": "https://ruangbukusaya.blog/books/you-do-you-discovering-life-through-experiments-self-awareness",
       "source": "Gramedia",
       "periplus_title": null,
       "edition": "Indonesian paperback (Gramedia Pustaka Utama)",
@@ -1715,6 +1715,45 @@
         "drive_view": "https://drive.google.com/file/d/1EWXCfwld11L9KvLeRk5SuJjUGGWA_YTA/view"
       },
       "note": "Cover Gramedia terverifikasi visual 2026-12-11; ISBN halaman Gramedia 9786020649344 (antrian mencatat 9786020649351); disiapkan untuk slot 13 Des 2026 pagi.",
+      "drive_id": "1EWXCfwld11L9KvLeRk5SuJjUGGWA_YTA"
+    },
+    "covers/you-do-you-discovering-life-through-experiments-self-awareness.jpg": {
+      "slug": "you-do-you-discovering-life-through-experiments-self-awareness",
+      "book_slug": "you-do-you-discovering-life-through-experiments-self-awareness",
+      "title": "You Do You: Discovering Life through Experiments & Self-Awareness",
+      "author": "Fellexandro Ruby",
+      "review_url": "https://ruangbukusaya.blog/reviews/you-do-you-karya-fellexandro-ruby-ulasan-ikigai-quarter-life-crisis-dan-eksperim",
+      "book_url": "https://ruangbukusaya.blog/books/you-do-you-discovering-life-through-experiments-self-awareness",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Gramedia Pustaka Utama)",
+      "isbn": "9786020649344",
+      "publisher": "Gramedia Pustaka Utama",
+      "price": "Rp128.000",
+      "product_url": "https://www.gramedia.com/products/you-do-you-discovering-life-through-experiments-self-awareness",
+      "source_image_url": "https://cdn.gramedia.com/uploads/picture_meta/2023/6/16/y3sd5cbky6xx4pdkipmeic.jpeg",
+      "width": 650,
+      "height": 972,
+      "trimmed_size": [
+        650,
+        972
+      ],
+      "bytes": 243283,
+      "sha256": "19e7194a7c7287dcded641512639567557cf9c78f8cb7b33aff0b40fd0222974",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/you-do-you-discovering-life-through-experiments-self-awareness-cover.webp",
+        "w400_webp": "covers/you-do-you-discovering-life-through-experiments-self-awareness-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/you-do-you-discovering-life-through-experiments-self-awareness.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/you-do-you-discovering-life-through-experiments-self-awareness.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/you-do-you-discovering-life-through-experiments-self-awareness.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1EWXCfwld11L9KvLeRk5SuJjUGGWA_YTA=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1EWXCfwld11L9KvLeRk5SuJjUGGWA_YTA/view"
+      },
+      "note": "Cover Gramedia terverifikasi visual 2026-12-11; disalin 13 Des 2026 dari slug prediksi you-do-you ke slug buku sebenarnya setelah ulasan Arka Nugraha terbit; ISBN cetak 9786020649344 (9786020649351 adalah ISBN PDF).",
       "drive_id": "1EWXCfwld11L9KvLeRk5SuJjUGGWA_YTA"
     },
     "covers/gadis-kretek.jpg": {
