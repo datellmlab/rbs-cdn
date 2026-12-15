@@ -1,7 +1,7 @@
 {
   "name": "RBS CDN",
   "version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "storages": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public",
     "vercel": "https://rbs-cdn.vercel.app",
@@ -2440,6 +2440,45 @@
       },
       "drive_id": "1vGHiP7LNHcgpfvybGVGE539enQzHBdbz",
       "note": "Sampul klasik Lentera Dipantara (Ong Hari Wahyu), cetakan 9 Sep 2011, ISBN 979-97312-6-7. Scan halaman sampul dokumen Scribd."
+    },
+    "covers/deep-work.jpg": {
+      "slug": "deep-work",
+      "book_slug": "deep-work",
+      "title": "Deep Work: Cara Berhasil Fokus di Dunia yang Ramai dan Penuh Gangguan",
+      "author": "Cal Newport",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/deep-work",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Elex Media Komputindo)",
+      "isbn": "9786230020780",
+      "publisher": "Elex Media Komputindo",
+      "price": null,
+      "product_url": "https://www.gramedia.com/products/deep-work-cara-berhasil-fokus-di-dunia-yang-ramai-dan-penuh",
+      "source_image_url": "https://cdn.gramedia.com/uploads/items/9786230020780_Cover_Deep_Work.jpg",
+      "width": 650,
+      "height": 957,
+      "trimmed_size": [
+        650,
+        957
+      ],
+      "bytes": 124638,
+      "sha256": "4c1cecf2dbc2a89502bbafd0638df2df587cc545614fce08d703d3ef51422875",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/deep-work-cover.webp",
+        "w400_webp": "covers/deep-work-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/deep-work.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/deep-work.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/deep-work.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1IVJ11icxvoDGa--_j9qKcIYR_H8dDmhd=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1IVJ11icxvoDGa--_j9qKcIYR_H8dDmhd/view"
+      },
+      "note": "Cover Gramedia edisi Elex Media Komputindo terverifikasi visual 2026-12-15 (judul, penulis, edisi benar, bersih tanpa watermark); harga tidak tampil di halaman Gramedia saat diunduh; slot 15 Des 2026 siang.",
+      "drive_id": "1IVJ11icxvoDGa--_j9qKcIYR_H8dDmhd"
     }
   },
   "storage_status": {
