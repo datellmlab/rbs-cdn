@@ -1,7 +1,7 @@
 {
   "name": "RBS CDN",
   "version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "storages": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public",
     "vercel": "https://rbs-cdn.vercel.app",
@@ -2479,6 +2479,45 @@
       },
       "note": "Cover Gramedia edisi Elex Media Komputindo terverifikasi visual 2026-12-15 (judul, penulis, edisi benar, bersih tanpa watermark); harga tidak tampil di halaman Gramedia saat diunduh; slot 15 Des 2026 siang.",
       "drive_id": "1IVJ11icxvoDGa--_j9qKcIYR_H8dDmhd"
+    },
+    "covers/a-brief-history-of-time-sejarah-singkat-waktu.jpg": {
+      "slug": "a-brief-history-of-time-sejarah-singkat-waktu",
+      "book_slug": "a-brief-history-of-time-sejarah-singkat-waktu",
+      "title": "A Brief History of Time: Sejarah Singkat Waktu",
+      "author": "Stephen Hawking",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/a-brief-history-of-time-sejarah-singkat-waktu",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Gramedia Pustaka Utama)",
+      "isbn": "9789792292121",
+      "publisher": "Gramedia Pustaka Utama",
+      "price": null,
+      "product_url": "https://www.gramedia.com/products/a-brief-history-of-time-sejarah-singkat-waktu",
+      "source_image_url": "https://cdn.gramedia.com/uploads/items/9789792292121_a-brief-history-of-time_sejarah-singkat-waktu.jpg",
+      "width": 650,
+      "height": 970,
+      "trimmed_size": [
+        650,
+        970
+      ],
+      "bytes": 35581,
+      "sha256": "1a2bb1881408cddf3008d17ee7b2fb1238ae0dbcfcd3fa0a20ee27d60a1a7c2b",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/a-brief-history-of-time-sejarah-singkat-waktu-cover.webp",
+        "w400_webp": "covers/a-brief-history-of-time-sejarah-singkat-waktu-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/a-brief-history-of-time-sejarah-singkat-waktu.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/a-brief-history-of-time-sejarah-singkat-waktu.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/a-brief-history-of-time-sejarah-singkat-waktu.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1fe-1XCUg1Qtzo2JThT6Tyy4lPRdWNp0O=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1fe-1XCUg1Qtzo2JThT6Tyy4lPRdWNp0O/view"
+      },
+      "note": "Cover Gramedia edisi Gramedia Pustaka Utama terverifikasi visual 2026-12-16 (judul, penulis, edisi benar, bersih tanpa watermark); harga tampil 0 di halaman Gramedia saat diunduh; slot Yoga dimajukan 16 Des 2026 pagi karena profil Arka dan Rania tidak bisa masuk.",
+      "drive_id": "1fe-1XCUg1Qtzo2JThT6Tyy4lPRdWNp0O"
     }
   },
   "storage_status": {
