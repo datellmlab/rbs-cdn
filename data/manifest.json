@@ -1,7 +1,7 @@
 {
   "name": "RBS CDN",
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "storages": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public",
     "vercel": "https://rbs-cdn.vercel.app",
@@ -2251,7 +2251,7 @@
       "book_slug": "mati-baik-baik-kawan",
       "title": "Mati Baik-Baik, Kawan",
       "author": "Martin Aleida",
-      "review_url": null,
+      "review_url": "https://ruangbukusaya.blog/reviews/mati-baik-baik-kawan-karya-martin-aleida-ulasan-cerpen-luka-1965-dan-kesaksian-y",
       "book_url": "https://ruangbukusaya.blog/books/mati-baik-baik-kawan",
       "source": "Unggahan Chacha",
       "periplus_title": null,
@@ -2518,6 +2518,45 @@
       },
       "note": "Cover Gramedia edisi Gramedia Pustaka Utama terverifikasi visual 2026-12-16 (judul, penulis, edisi benar, bersih tanpa watermark); harga tampil 0 di halaman Gramedia saat diunduh; slot Yoga dimajukan 16 Des 2026 pagi karena profil Arka dan Rania tidak bisa masuk.",
       "drive_id": "1fe-1XCUg1Qtzo2JThT6Tyy4lPRdWNp0O"
+    },
+    "covers/mati-baik-baik-kawan-martin-aleida.jpg": {
+      "slug": "mati-baik-baik-kawan-martin-aleida",
+      "book_slug": "mati-baik-baik-kawan-martin-aleida",
+      "title": "Mati Baik-Baik, Kawan",
+      "author": "Martin Aleida",
+      "review_url": "https://ruangbukusaya.blog/reviews/mati-baik-baik-kawan-karya-martin-aleida-ulasan-cerpen-luka-1965-dan-kesaksian-y",
+      "book_url": "https://ruangbukusaya.blog/books/mati-baik-baik-kawan-martin-aleida",
+      "source": "Unggahan Chacha",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Ultimus, cetakan 1 Januari 2014)",
+      "isbn": "9786028331326",
+      "publisher": "Ultimus",
+      "price": "Rp40.000",
+      "product_url": "https://ultimus-online.com/index.php/toko-buku/terbitan-ultimus/product/138-mati-baik-baik-kawan",
+      "source_image_url": null,
+      "width": 345,
+      "height": 500,
+      "trimmed_size": [
+        345,
+        500
+      ],
+      "bytes": 63609,
+      "sha256": "4770ef52ccb8cd6b12d5501151e25e47f617d926576ece63cf6482f337343730",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/mati-baik-baik-kawan-martin-aleida-cover.webp",
+        "w400_webp": "covers/mati-baik-baik-kawan-martin-aleida-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/mati-baik-baik-kawan-martin-aleida.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/mati-baik-baik-kawan-martin-aleida.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/mati-baik-baik-kawan-martin-aleida.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1qLJe_2sudqF9j3YUwhIjinHvCA-2WGkv=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1qLJe_2sudqF9j3YUwhIjinHvCA-2WGkv/view"
+      },
+      "note": "Cover dari unggahan Chacha (2026-12-11), desain sama dengan file toko resmi Ultimus 345x500; tidak ada sumber resmi lebih besar. Terbit pertama Akar Indonesia 2009. Kandidat siklus ulasan berikutnya. Slug buku sebenarnya di situs mati-baik-baik-kawan-martin-aleida (terbit 17 Des 2026 pagi, Bimo Santoso); cover disalin ke slug sebenarnya.",
+      "drive_id": "1qLJe_2sudqF9j3YUwhIjinHvCA-2WGkv"
     }
   },
   "storage_status": {
