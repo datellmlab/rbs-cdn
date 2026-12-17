@@ -2557,6 +2557,45 @@
       },
       "note": "Cover dari unggahan Chacha (2026-12-11), desain sama dengan file toko resmi Ultimus 345x500; tidak ada sumber resmi lebih besar. Terbit pertama Akar Indonesia 2009. Kandidat siklus ulasan berikutnya. Slug buku sebenarnya di situs mati-baik-baik-kawan-martin-aleida (terbit 17 Des 2026 pagi, Bimo Santoso); cover disalin ke slug sebenarnya.",
       "drive_id": "1qLJe_2sudqF9j3YUwhIjinHvCA-2WGkv"
+    },
+    "covers/astrofisika-untuk-orang-sibuk.jpg": {
+      "slug": "astrofisika-untuk-orang-sibuk",
+      "book_slug": "astrofisika-untuk-orang-sibuk",
+      "title": "Astrofisika untuk Orang Sibuk",
+      "author": "Neil deGrasse Tyson",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/astrofisika-untuk-orang-sibuk",
+      "source": "Google Books",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Gramedia Pustaka Utama)",
+      "isbn": "9786020616322",
+      "publisher": "Gramedia Pustaka Utama",
+      "price": null,
+      "product_url": "https://play.google.com/store/books/details/Astrofisika_untuk_Orang_Sibuk?id=wMx1DwAAQBAJ&hl=en_US",
+      "source_image_url": "https://books.google.com/books/content?id=wMx1DwAAQBAJ&printsec=frontcover&img=1&zoom=3&edge=curl&source=gbs_api",
+      "width": 575,
+      "height": 852,
+      "trimmed_size": [
+        575,
+        852
+      ],
+      "bytes": 156835,
+      "sha256": "353602b1d157d77afe8a6d0f1194664f8ce48bf490398cc762bb916e07f47dfb",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/astrofisika-untuk-orang-sibuk-cover.webp",
+        "w400_webp": "covers/astrofisika-untuk-orang-sibuk-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/astrofisika-untuk-orang-sibuk.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/astrofisika-untuk-orang-sibuk.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/astrofisika-untuk-orang-sibuk.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/14txAjPGtsRhlx49rlUptUXzEAClh-Ji1=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/14txAjPGtsRhlx49rlUptUXzEAClh-Ji1/view"
+      },
+      "note": "Cover Google Books edisi Gramedia Pustaka Utama terverifikasi visual 2026-12-17 (judul, penulis, logo GPU, bersih tanpa watermark, bukan placeholder); halaman produk Gramedia edisi Indonesia sudah 404 saat dicek 2026-12-17, jadi sumber berikutnya Google Books per ISBN; slot 17 Des 2026 siang (dimajukan dari Sabtu 19 Des siang karena profil Arka/Rania tidak bisa masuk).",
+      "drive_id": "14txAjPGtsRhlx49rlUptUXzEAClh-Ji1"
     }
   },
   "storage_status": {
