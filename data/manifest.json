@@ -1,7 +1,7 @@
 {
   "name": "RBS CDN",
   "version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "storages": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public",
     "vercel": "https://rbs-cdn.vercel.app",
@@ -2596,6 +2596,357 @@
       },
       "note": "Cover Google Books edisi Gramedia Pustaka Utama terverifikasi visual 2026-12-17 (judul, penulis, logo GPU, bersih tanpa watermark, bukan placeholder); halaman produk Gramedia edisi Indonesia sudah 404 saat dicek 2026-12-17, jadi sumber berikutnya Google Books per ISBN; slot 17 Des 2026 siang (dimajukan dari Sabtu 19 Des siang karena profil Arka/Rania tidak bisa masuk).",
       "drive_id": "14txAjPGtsRhlx49rlUptUXzEAClh-Ji1"
+    },
+    "covers/amba.jpg": {
+      "slug": "amba",
+      "book_slug": "amba",
+      "title": "Amba",
+      "author": "Laksmi Pamuntjak",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/amba",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback cover baru (Gramedia Pustaka Utama)",
+      "isbn": "9786020350219",
+      "publisher": "Gramedia Pustaka Utama",
+      "price": null,
+      "product_url": "https://www.gramedia.com/products/amba",
+      "source_image_url": "https://cdn.gramedia.com/uploads/items/9786020350219_AMBA-2020_C-Front-1_kNTJr7r.jpg",
+      "width": 650,
+      "height": 903,
+      "trimmed_size": [
+        650,
+        903
+      ],
+      "bytes": 133080,
+      "sha256": "58d1300c618c5eaef4c5899d5cad70e187650f4c6fe84f0bbf3fe0fda9953661",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/amba-cover.webp",
+        "w400_webp": "covers/amba-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/amba.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/amba.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/amba.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/15qx7o8A1HsC_meL-qw2NRUM5e8quEn7k=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/15qx7o8A1HsC_meL-qw2NRUM5e8quEn7k/view"
+      },
+      "note": "Cover Gramedia edisi cover baru GPU terverifikasi visual 2026-12-18 (judul, penulis, logo GPU, bersih tanpa watermark); ISBN pada nama file produk cocok 9786020350219; pra-produksi ulasan 19-25 Des 2026 (lead-time 48 jam).",
+      "drive_id": "15qx7o8A1HsC_meL-qw2NRUM5e8quEn7k"
+    },
+    "covers/mengapa-kita-tidur.jpg": {
+      "slug": "mengapa-kita-tidur",
+      "book_slug": "mengapa-kita-tidur",
+      "title": "Mengapa Kita Tidur: Mengungkap Keampuhan Tidur dan Bermimpi",
+      "author": "Matthew Walker",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/mengapa-kita-tidur",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Gramedia Pustaka Utama, 2021)",
+      "isbn": "9786020638614",
+      "publisher": "Gramedia Pustaka Utama",
+      "price": null,
+      "product_url": null,
+      "source_image_url": "https://cdn.gramedia.com/uploads/items/9786020638614_Why_We_Sleep_C_1_4_R1-1.jpg",
+      "width": 650,
+      "height": 1001,
+      "trimmed_size": [
+        650,
+        1001
+      ],
+      "bytes": 268607,
+      "sha256": "20b6db68720ef55a96d27591a6d5559a51ec16265f22c050a5d860400e6199a4",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/mengapa-kita-tidur-cover.webp",
+        "w400_webp": "covers/mengapa-kita-tidur-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/mengapa-kita-tidur.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/mengapa-kita-tidur.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/mengapa-kita-tidur.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1qg12j1tTXJjL-MPxaqe6ck10AFZih7YW=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1qg12j1tTXJjL-MPxaqe6ck10AFZih7YW/view"
+      },
+      "note": "Cover file resmi Gramedia (ISBN pada nama file) terverifikasi visual 2026-12-18, diambil dari halaman artikel Gramedia karena halaman produk tidak ditemukan (slug produk 404); bersih tanpa watermark; pra-produksi ulasan 19-25 Des 2026.",
+      "drive_id": "1qg12j1tTXJjL-MPxaqe6ck10AFZih7YW"
+    },
+    "covers/saman.jpg": {
+      "slug": "saman",
+      "book_slug": "saman",
+      "title": "Saman",
+      "author": "Ayu Utami",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/saman",
+      "source": "Google Books",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Kepustakaan Populer Gramedia)",
+      "isbn": "9789799105707",
+      "publisher": "Kepustakaan Populer Gramedia",
+      "price": null,
+      "product_url": "https://www.google.co.id/books/edition/_/NLQ8DwAAQBAJ?hl=id",
+      "source_image_url": "https://books.google.com/books/content?id=NLQ8DwAAQBAJ&printsec=frontcover&img=1&zoom=3&edge=curl&source=gbs_api",
+      "width": 575,
+      "height": 852,
+      "trimmed_size": [
+        575,
+        852
+      ],
+      "bytes": 121378,
+      "sha256": "e9063cd0494c3e82502efdfba6d94a6887d7738b460d32a693f3886b13aa916b",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/saman-cover.webp",
+        "w400_webp": "covers/saman-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/saman.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/saman.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/saman.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1B2MZHpltJAwJ8PXYra6cXiDgdNgjF8VA=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1B2MZHpltJAwJ8PXYra6cXiDgdNgjF8VA/view"
+      },
+      "note": "Cover Google Books edisi KPG ISBN 9789799105707 terverifikasi visual 2026-12-18; cover produk Gramedia saat ini desain cetakan 2023 (beda edisi) sehingga tidak dipakai; pra-produksi ulasan 19-25 Des 2026.",
+      "drive_id": "1B2MZHpltJAwJ8PXYra6cXiDgdNgjF8VA"
+    },
+    "covers/ikigai.jpg": {
+      "slug": "ikigai",
+      "book_slug": "ikigai",
+      "title": "Ikigai: Rahasia Hidup Bahagia dan Panjang Umur Orang Jepang",
+      "author": "Héctor García & Francesc Miralles",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/ikigai",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Renebook, 2019)",
+      "isbn": "9786021201800",
+      "publisher": "Renebook",
+      "price": null,
+      "product_url": "https://www.gramedia.com/products/ikigai-rahasia-hidup-bahagia-dan-panjang-umur-orang-jep",
+      "source_image_url": "https://cdn.gramedia.com/uploads/items/IKIGAI.jpg",
+      "width": 650,
+      "height": 1018,
+      "trimmed_size": [
+        650,
+        1018
+      ],
+      "bytes": 230716,
+      "sha256": "e6a2cfbddf59888d7e985084fc53c002e149aded62cbbc9833e9e68adb3945e2",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/ikigai-cover.webp",
+        "w400_webp": "covers/ikigai-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/ikigai.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/ikigai.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/ikigai.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/16UN04UxTKXOCwcxt_ibXAgMsEc1ec9Yu=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/16UN04UxTKXOCwcxt_ibXAgMsEc1ec9Yu/view"
+      },
+      "note": "Cover Gramedia edisi Renebook terverifikasi visual 2026-12-18 (logo renebook, judul, penulis, bersih tanpa watermark); pra-produksi ulasan 19-25 Des 2026.",
+      "drive_id": "16UN04UxTKXOCwcxt_ibXAgMsEc1ec9Yu"
+    },
+    "covers/atheis.jpg": {
+      "slug": "atheis",
+      "book_slug": "atheis",
+      "title": "Atheis",
+      "author": "Achdiat K. Mihardja",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/atheis",
+      "source": "Google Books",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Balai Pustaka)",
+      "isbn": "9789794071854",
+      "publisher": "Balai Pustaka",
+      "price": null,
+      "product_url": "https://www.google.co.id/books/edition/Atheis/cEopEAAAQBAJ?hl=id",
+      "source_image_url": "https://books.google.com/books/content?id=cEopEAAAQBAJ&printsec=frontcover&img=1&zoom=3&edge=curl&source=gbs_api",
+      "width": 551,
+      "height": 750,
+      "trimmed_size": [
+        551,
+        750
+      ],
+      "bytes": 20615,
+      "sha256": "719895e78512ed943d4e3268319a64a11ec6eef654cfa6f12c776803f448ea69",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/atheis-cover.webp",
+        "w400_webp": "covers/atheis-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/atheis.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/atheis.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/atheis.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1xLr_M91-wluMMeAf0IW8u1wSb3QxyAsP=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1xLr_M91-wluMMeAf0IW8u1wSb3QxyAsP/view"
+      },
+      "note": "Cover Google Books edisi Balai Pustaka ISBN 9794071854/9789794071854 terverifikasi visual 2026-12-18; halaman produk Gramedia tidak ada (404); crop mark sudut dipangkas; pra-produksi ulasan 19-25 Des 2026.",
+      "drive_id": "1xLr_M91-wluMMeAf0IW8u1wSb3QxyAsP"
+    },
+    "covers/robohnya-surau-kami.jpg": {
+      "slug": "robohnya-surau-kami",
+      "book_slug": "robohnya-surau-kami",
+      "title": "Robohnya Surau Kami",
+      "author": "A.A. Navis",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/robohnya-surau-kami",
+      "source": "Google Books",
+      "periplus_title": null,
+      "edition": "Indonesian paperback kumpulan cerpen (Gramedia Pustaka Utama)",
+      "isbn": "9789792261295",
+      "publisher": "Gramedia Pustaka Utama",
+      "price": null,
+      "product_url": "https://www.google.co.id/books/edition/Robohnya_surau_kami/glkzQDIK2sUC?hl=id",
+      "source_image_url": "https://books.google.com/books/content?id=glkzQDIK2sUC&printsec=frontcover&img=1&zoom=3&edge=curl&source=gbs_api",
+      "width": 575,
+      "height": 895,
+      "trimmed_size": [
+        575,
+        895
+      ],
+      "bytes": 53066,
+      "sha256": "512a02133ab7d721c80f200136d2c3684985dfe3fc0e0826de92609cf9d87f86",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/robohnya-surau-kami-cover.webp",
+        "w400_webp": "covers/robohnya-surau-kami-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/robohnya-surau-kami.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/robohnya-surau-kami.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/robohnya-surau-kami.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1Kh8CqrIlg-8qW-PZ2Z61RlIZudXrbYBe=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1Kh8CqrIlg-8qW-PZ2Z61RlIZudXrbYBe/view"
+      },
+      "note": "Cover Google Books edisi GPU terverifikasi visual 2026-12-18 (judul, penulis, logo GPU, bersih); halaman produk Gramedia tidak ditemukan (404); pra-produksi ulasan 19-25 Des 2026.",
+      "drive_id": "1Kh8CqrIlg-8qW-PZ2Z61RlIZudXrbYBe"
+    },
+    "covers/factfulness.jpg": {
+      "slug": "factfulness",
+      "book_slug": "factfulness",
+      "title": "Factfulness: Sepuluh Alasan Kita Keliru tentang Dunia",
+      "author": "Hans Rosling, Ola Rosling & Anna Rosling Rönnlund",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/factfulness",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Gramedia Pustaka Utama, 2019)",
+      "isbn": "9786020620138",
+      "publisher": "Gramedia Pustaka Utama",
+      "price": null,
+      "product_url": "https://www.gramedia.com/products/factfulness-10-alasan-kita-keliru-tentang-dunia",
+      "source_image_url": "https://cdn.gramedia.com/uploads/items/9786020620138_Factfulness_10-Alasan-kita-keliru-tentang-dunia.jpg",
+      "width": 650,
+      "height": 1007,
+      "trimmed_size": [
+        650,
+        1007
+      ],
+      "bytes": 110999,
+      "sha256": "bd763f97cb2f7eb155d7b4fb99ccdbd18d08937ea7ff12a5fef887398028eaf1",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/factfulness-cover.webp",
+        "w400_webp": "covers/factfulness-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/factfulness.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/factfulness.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/factfulness.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1kdR2ye7E3bkYhMpIbCr19-XzRlZX8itw=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1kdR2ye7E3bkYhMpIbCr19-XzRlZX8itw/view"
+      },
+      "note": "Cover Gramedia edisi GPU terverifikasi visual 2026-12-18; ISBN pada nama file produk cocok 9786020620138; bersih tanpa watermark; pra-produksi ulasan 19-25 Des 2026.",
+      "drive_id": "1kdR2ye7E3bkYhMpIbCr19-XzRlZX8itw"
+    },
+    "covers/semua-ikan-di-langit.jpg": {
+      "slug": "semua-ikan-di-langit",
+      "book_slug": "semua-ikan-di-langit",
+      "title": "Semua Ikan di Langit",
+      "author": "Ziggy Zezsyazeoviennazabrizkie",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/semua-ikan-di-langit",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Grasindo, 2017)",
+      "isbn": "9786023758067",
+      "publisher": "Grasindo",
+      "price": null,
+      "product_url": "https://www.gramedia.com/products/semua-ikan-di-langit-2",
+      "source_image_url": "https://cdn.gramedia.com/uploads/items/Cover_Semua_Ikan_di_Langit_page-0001.jpg",
+      "width": 600,
+      "height": 866,
+      "trimmed_size": [
+        600,
+        866
+      ],
+      "bytes": 239451,
+      "sha256": "414dd3ca92ab1a285e82ac98d4aa6c49af874b10b36ae7771eff2881f93bb62b",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/semua-ikan-di-langit-cover.webp",
+        "w400_webp": "covers/semua-ikan-di-langit-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/semua-ikan-di-langit.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/semua-ikan-di-langit.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/semua-ikan-di-langit.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/11_qGiL0-kBpc8BpD9VpoFtJoTFBIWNjH=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/11_qGiL0-kBpc8BpD9VpoFtJoTFBIWNjH/view"
+      },
+      "note": "Cover Gramedia edisi Grasindo 2017 terverifikasi visual 2026-12-18; gambar produk menyertakan punggung buku di sisi kiri, dipangkas 50px menjadi sampul depan saja; pra-produksi ulasan 19-25 Des 2026.",
+      "drive_id": "11_qGiL0-kBpc8BpD9VpoFtJoTFBIWNjH"
+    },
+    "covers/esensialisme.jpg": {
+      "slug": "esensialisme",
+      "book_slug": "esensialisme",
+      "title": "Esensialisme: Pentingkan yang Penting Saja",
+      "author": "Greg McKeown",
+      "review_url": null,
+      "book_url": "https://ruangbukusaya.blog/books/esensialisme",
+      "source": "Gramedia",
+      "periplus_title": null,
+      "edition": "Indonesian paperback (Gramedia Pustaka Utama, 2022)",
+      "isbn": "9786020656151",
+      "publisher": "Gramedia Pustaka Utama",
+      "price": null,
+      "product_url": "https://www.gramedia.com/products/esensialisme-pentingkan-yang-penting-saja",
+      "source_image_url": "https://cdn.gramedia.com/uploads/items/Esensialisme_C_1_4_FINAL-1.jpg",
+      "width": 650,
+      "height": 970,
+      "trimmed_size": [
+        650,
+        970
+      ],
+      "bytes": 112153,
+      "sha256": "437284ccd8d1744a32f3a3e50d779a86f2ae450420723b8d1a90b0fa0bf5e690",
+      "mime": "image/jpeg",
+      "variants": {
+        "cover_webp": "covers/esensialisme-cover.webp",
+        "w400_webp": "covers/esensialisme-400.webp"
+      },
+      "urls": {
+        "jsdelivr": "https://cdn.jsdelivr.net/gh/datellmlab/rbs-cdn@main/public/covers/esensialisme.jpg",
+        "vercel": "https://rbs-cdn.vercel.app/cdn/covers/esensialisme.jpg",
+        "vm": "https://chacha-vm.tail8c9c34.ts.net/cdn/covers/esensialisme.jpg",
+        "drive": "https://lh3.googleusercontent.com/d/1hWvQR1trk750JuQ7nN1wKEWGEc3xSELw=w1600",
+        "telegram_file_id": null,
+        "drive_view": "https://drive.google.com/file/d/1hWvQR1trk750JuQ7nN1wKEWGEc3xSELw/view"
+      },
+      "note": "Cover Gramedia edisi GPU (terbit 16 Feb 2022) terverifikasi visual 2026-12-18, bersih tanpa watermark; ISBN 9786020656151 dari katalog perpustakaan (cet. 8, GPU, check digit valid), belum terkonfirmasi di halaman Gramedia/Google Books (API 429 saat dicek); pra-produksi ulasan 19-25 Des 2026.",
+      "drive_id": "1hWvQR1trk750JuQ7nN1wKEWGEc3xSELw"
     }
   },
   "storage_status": {
